@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쭈꾸미 브랜드 인도네시아 진출 시장조사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A2F4A;
+  --navy-deep:#101E30;
+  --navy-mid:#2A4664;
+  --coral:#C44B3C;
+  --coral-deep:#9B342A;
+  --coral-soft:#F6E7E4;
+  --cream:#F5F0E9;
+  --paper:#FFFcf8;
+  --ink:#2C2B28;
+  --muted:#5E5C58;
+  --faint:#8A8782;
+  --line:#E3DDD4;
+  --line-strong:#C9C2B6;
+  --local:#2C6B52;
+  --local-bg:#E6F3EC;
+  --import:#2A4F78;
+  --import-bg:#E7EEF6;
+  --check:#8C6210;
+  --check-bg:#F7F0DC;
+  --hard:#7A3B34;
+  --hard-bg:#F6E8E6;
+  --shadow:0 10px 30px rgba(16,30,48,.08);
+  --radius:12px;
+  --font:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;
+  --max:1120px;
+  --toc:230px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--cream);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:var(--navy-mid);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--coral)}
+h1,h2,h3,h4{font-weight:700;line-height:1.3;color:var(--navy);letter-spacing:-0.02em;margin:0}
+p{margin:0 0 1rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+/* ---- cover ---- */
+.hero{background:linear-gradient(165deg,var(--navy-deep) 0%,var(--navy) 58%,#243E5C 100%);color:#F8F4EF;padding:56px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 80% 60% at 100% 0%,rgba(196,75,60,.28),transparent 55%),
+  repeating-linear-gradient(-18deg,transparent 0 18px,rgba(255,255,255,.025) 18px 19px);
+  pointer-events:none}
+.hero .wrap{position:relative}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.12em;text-transform:none;color:#D9D1C7;font-weight:500;margin-bottom:36px}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px}
+.hero-kicker:before{content:"";width:28px;height:2px;background:var(--coral);display:block}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1.2;margin:0 0 22px;max-width:16em}
+.hero-lead{font-size:17px;line-height:1.7;color:#E6DFD6;max-width:40em;margin:0 0 36px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:#D4CCC3;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}
+.hero-meta b{color:#fff;font-weight:600;margin-right:8px}
+.hero-bar{height:5px;background:linear-gradient(90deg,var(--coral) 0 28%,#E8A090 28% 42%,transparent 42%)}
+/* ---- findings ---- */
+.findings{margin-top:-40px;position:relative;z-index:2;padding-bottom:8px}
+.findings-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 20px 18px;min-height:148px}
+.card .label{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-bottom:10px}
+.card .num{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--navy);letter-spacing:-0.03em;line-height:1.2;margin:0 0 8px}
+.card .num em{font-style:normal;color:var(--coral)}
+.card .note{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 10px;border-radius:999px;vertical-align:middle}
+.badge-ok{background:var(--coral-soft);color:var(--coral-deep)}
+.badge-navy{background:#E8EEF4;color:var(--navy)}
+/* ---- layout with toc ---- */
+.layout{display:grid;grid-template-columns:var(--toc) minmax(0,1fr);gap:48px;align-items:start;padding:40px 0 80px}
+.toc{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;padding:4px 8px 8px 0}
+.toc h2{font-size:12px;letter-spacing:.14em;color:var(--faint);font-weight:700;margin:0 0 12px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc > ol > li{margin:0 0 2px}
+.toc a{display:block;text-decoration:none;color:var(--muted);font-size:13px;line-height:1.4;padding:6px 10px;border-left:2px solid transparent;border-radius:0 6px 6px 0}
+.toc a:hover{color:var(--navy);background:rgba(26,47,74,.04)}
+.toc a.is-active{color:var(--navy);font-weight:600;border-left-color:var(--coral);background:#fff}
+.toc .sub{padding-left:6px}
+.toc .sub a{font-size:12px;padding:3px 10px 3px 16px;color:var(--faint)}
+.toc-toggle{display:none}
+.content{min-width:0}
+/* ---- typography in content ---- */
+.sec{margin:0 0 56px;scroll-margin-top:24px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 8px}
+.sec-num{font-size:13px;font-weight:700;color:var(--coral);letter-spacing:.08em;flex:none}
+.sec h2{font-size:clamp(22px,2.2vw,28px)}
+.sec-rule{width:48px;height:3px;background:var(--coral);margin:0 0 20px;border:0}
+.sec h3{font-size:18px;margin:28px 0 12px;scroll-margin-top:24px}
+.sec h3:before{content:"";display:inline-block;width:8px;height:8px;border-radius:1px;background:var(--coral);margin-right:10px;transform:translateY(-1px)}
+.lede{font-size:17px;color:var(--ink)}
+.small{font-size:13.5px;color:var(--muted)}
+ul.plain,ol.plain{margin:0 0 1.1rem;padding:0 0 0 1.15rem}
+ul.plain li,ol.plain li{margin:0 0 .4rem}
+ul.plain li::marker{color:var(--coral)}
+/* ---- callouts ---- */
+.callout{border-radius:10px;padding:16px 18px 14px 20px;margin:0 0 20px;border:1px solid var(--line);background:#fff;border-left:4px solid var(--navy)}
+.callout.risk{border-left-color:var(--coral);background:#FDF8F7}
+.callout.note{border-left-color:var(--check);background:#FCF9F1}
+.callout.verdict{border-left-color:var(--coral);background:#fff}
+.callout .k{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--navy);margin-bottom:6px}
+.callout.risk .k{color:var(--coral-deep)}
+.callout.note .k{color:var(--check)}
+.callout p:last-child{margin:0}
+/* ---- tags ---- */
+.tag{display:inline-block;font-size:11px;font-weight:700;line-height:1.3;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.tag-local{background:var(--local-bg);color:var(--local)}
+.tag-import{background:var(--import-bg);color:var(--import)}
+.tag-check{background:var(--check-bg);color:var(--check)}
+.tag-hard{background:var(--hard-bg);color:var(--hard)}
+.tag-na{background:#EEECE8;color:#666}
+/* ---- tables ---- */
+.table-wrap{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45;min-width:520px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-weight:600;font-size:12.5px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#FBF8F4}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{caption-side:bottom;text-align:left;font-size:12.5px;color:var(--muted);padding:8px 4px 0;background:transparent}
+/* ---- props ---- */
+.props{display:grid;grid-template-columns:160px 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 16px;background:#fff}
+.props div{padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.props div:nth-last-child(-n+2){border-bottom:0}
+.props .k{background:#F3EFE8;font-weight:600;color:var(--navy)}
+/* ---- pros cons ---- */
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 20px}
+.pc article{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pc h4{font-size:13px;letter-spacing:.06em;padding:10px 14px;color:#fff}
+.pc .pro h4{background:#2C6B52}
+.pc .con h4{background:#8B3E38}
+.pc ul{margin:0;padding:10px 14px 12px 28px;font-size:14px}
+.pc li{margin:0 0 6px}
+/* ---- charts ---- */
+.chart{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 16px;margin:0 0 20px}
+.chart h4{font-size:15px;margin:0 0 4px}
+.chart .caption{font-size:12.5px;color:var(--muted);margin:0 0 16px}
+.bar-row{display:grid;grid-template-columns:minmax(120px,28%) 1fr auto;gap:10px 12px;align-items:center;margin:0 0 9px;font-size:13px}
+.bar-row .nm{color:var(--navy);font-weight:500}
+.bar-track{height:10px;background:#EEE9E1;border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:var(--navy-mid)}
+.bar-fill.accent{background:var(--coral)}
+.bar-row .vl{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px;white-space:nowrap}
+/* ---- timeline ---- */
+.timeline{margin:8px 0 24px;padding:0;list-style:none;border-left:2px solid var(--line);margin-left:14px}
+.timeline li{position:relative;padding:0 0 24px 28px}
+.timeline li:last-child{padding-bottom:0}
+.timeline .dot{position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--coral);box-sizing:border-box}
+.timeline .dot span{position:absolute;inset:3px;border-radius:50%;background:var(--coral)}
+.timeline h4{font-size:15px;margin:0 0 4px}
+.timeline p{margin:0;font-size:14px;color:var(--muted)}
+/* ---- calculator ---- */
+.calc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 16px;box-shadow:0 4px 16px rgba(16,30,48,.04)}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 18px}
+.calc label{display:block;font-size:12px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.calc input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line-strong);border-radius:8px;background:#FFFcf8;color:var(--ink)}
+.calc input:focus{outline:2px solid var(--coral);outline-offset:1px;border-color:transparent}
+.calc-out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.calc-out div{background:var(--cream);border-radius:10px;padding:12px 14px}
+.calc-out .k{font-size:12px;color:var(--muted);font-weight:600}
+.calc-out .v{font-size:18px;font-weight:700;color:var(--navy);letter-spacing:-0.02em}
+.calc-static{display:none}
+/* ---- sources ---- */
+.sources{list-style:none;margin:0;padding:0;counter-reset:src}
+.sources li{counter-increment:src;padding:8px 0 8px 2.2em;position:relative;border-bottom:1px solid var(--line);font-size:13.5px}
+.sources li:before{content:counter(src) ".";position:absolute;left:0;color:var(--coral);font-weight:700;font-size:13px}
+.sources .t{font-weight:600;color:var(--navy)}
+.sources .m{color:var(--muted);font-size:12.5px}
+.sources a{display:block;word-break:break-all;font-size:12.5px;color:var(--navy-mid);margin-top:2px}
+/* ---- footer ---- */
+.site-foot{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--muted)}
+.site-foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* mobile nav */
+.mob-bar{display:none}
+@media screen and (max-width:900px){
+  .findings-grid{grid-template-columns:1fr 1fr}
+  .layout{grid-template-columns:1fr;gap:0;padding-top:16px}
+  .toc{display:none;position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:24px}
+  .toc.is-open{display:block}
+  .mob-bar{display:flex;position:sticky;top:0;z-index:20;background:rgba(245,240,233,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px;justify-content:space-between;align-items:center}
+  .mob-bar button{font:inherit;font-size:13px;font-weight:600;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:6px 12px}
+  .mob-bar .ttl{font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pc,.calc-grid,.calc-out,.props{grid-template-columns:1fr}
+  .props .k{border-bottom:0}
+  .hero{padding:40px 0 64px}
+  .wrap{padding:0 18px}
+  .bar-row{grid-template-columns:1fr;gap:3px}
+  .sec,.sec h3,.sec-head{scroll-margin-top:64px}
+  table{min-width:0 !important;width:100%;font-size:12.5px}
+  th,td{padding:8px 8px;white-space:normal;overflow-wrap:anywhere}
+  td.num,th.num{white-space:nowrap}
+  .tag{white-space:normal}
+}
+
+@media screen and (max-width:560px){
+  .findings-grid{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+}
+/* ---- print ---- */
+@media print{
+  @page{size:A4;margin:12mm 12mm 14mm}
+  html,body{background:#fff;font-size:11pt;color:#111}
+  .mob-bar,.toc,.hero-bar,.site-foot a.top,.calc-controls,.no-print{display:none !important}
+  .calc-static{display:block !important}
+  .hero{background:var(--navy)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:22px 0 26px;margin:0 0 16px}
+  .hero:before{display:none}
+  .findings{margin-top:0}
+  .findings-grid{break-inside:avoid;grid-template-columns:1fr 1fr}
+  .card,.callout,.chart,.calc,.pc article,.props{break-inside:avoid;box-shadow:none}
+  .table-wrap{break-inside:auto;box-shadow:none}
+  .layout{display:block;padding:0}
+  .content{width:100%}
+  .print-toc{display:block !important;margin:16px 0 0;break-after:page}
+  .print-toc h2{font-size:16px;margin:0 0 8px}
+  .sec{break-inside:auto;margin:0 0 28px}
+  .sec-head,h3{break-after:avoid}
+  .props{grid-template-columns:140px 1fr !important}
+  .pc,.calc-grid,.calc-out{grid-template-columns:1fr 1fr !important}
+  .calc-out{grid-template-columns:1fr 1fr 1fr !important}
+  table{min-width:0 !important;font-size:10.5pt}
+  th,td{padding:7px 8px}
+  tr{break-inside:avoid}
+  thead{display:table-header-group}
+  .sec h3{margin:18px 0 8px}
+  a{color:inherit;text-decoration:none}
+  .sources a{text-decoration:underline;word-break:break-all}
+  .wrap{padding:0;max-width:none}
+  .tag,.badge{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  th{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+.print-toc{display:none}
+.print-toc ol{padding-left:1.2em}
+.print-toc a{text-decoration:none;color:var(--navy)}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="hero-kicker">시장조사 보고서</div>
+      <div>2026.12.06</div>
+    </div>
+    <h1>쭈꾸미 브랜드<br>인도네시아 진출 시장조사</h1>
+    <p class="hero-lead">대구·경산 기반 브랜드 ‘쭈나라꾸미’를 출발점으로, 국내 경쟁 브랜드, 인도네시아(반둥) 진출 타당성, 식자재 현지 조달, 새 브랜드 기획안을 정리했습니다. 2026.12.06 기준 공개 자료만 사용했습니다.</p>
+    <div class="hero-meta">
+      <span><b>작성</b>온나무 기획실</span>
+      <span><b>범위</b>브랜드 조사 · 한식 시장 · 할랄·법인 규제 · 식자재 · 기획안</span>
+      <span><b>형태</b>시장조사 보고서</span>
+    </div>
+  </div>
+</header>
+<div class="hero-bar"></div>
+
+<div class="wrap findings">
+  <div class="findings-grid">
+    <article class="card">
+      <div class="label">종합 판단</div>
+      <p class="num"><em>조건부 가능</em></p>
+      <p class="note">시범 매장은 해볼 만하나, 가맹 도입보다 새 자체 브랜드와 할랄 레시피 검증이 먼저입니다.</p>
+    </article>
+    <article class="card">
+      <div class="label">외국 가맹 등록 (STPW)</div>
+      <p class="num">본사 경력 <em>5년</em></p>
+      <p class="note">쭈나라꾸미는 2025년 11월 시작(1년차)이라 요건을 맞추기 어렵습니다.</p>
+    </article>
+    <article class="card">
+      <div class="label">가격 격차 (한국 12,000원 환산)</div>
+      <p class="num"><em>Rp167,000</em></p>
+      <p class="note">반둥 한식당 식사 메뉴는 Rp33,000~54,000대입니다. 가격을 크게 낮춰야 합니다.</p>
+    </article>
+    <article class="card">
+      <div class="label">할랄 인증</div>
+      <p class="num">중·대형 <em>의무</em></p>
+      <p class="note">식음료는 2024년 10월 18일부터 의무입니다. 맛술·소주는 쓸 수 없습니다.</p>
+    </article>
+  </div>
+</div>
+
+<nav class="mob-bar no-print" aria-label="모바일 탐색">
+  <div class="ttl">쭈꾸미 인도네시아 진출 조사</div>
+  <button type="button" id="tocBtn" aria-expanded="false">목차</button>
+</nav>
+
+<div class="wrap layout">
+  <nav class="toc" id="toc" aria-label="목차">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#summary">한눈에 보는 결론</a></li>
+      <li><a href="#brand">1. 쭈나라꾸미 조사</a>
+        <ol class="sub">
+          <li><a href="#fee">가맹 비용</a></li>
+          <li><a href="#finance">본사 재무</a></li>
+          <li><a href="#menu">메뉴와 가격</a></li>
+        </ol>
+      </li>
+      <li><a href="#domestic">2. 국내 브랜드 비교</a></li>
+      <li><a href="#indonesia">3. 인도네시아 타당성</a>
+        <ol class="sub">
+          <li><a href="#id-market">시장과 경쟁</a></li>
+          <li><a href="#id-halal">할랄</a></li>
+          <li><a href="#id-supply">쭈꾸미 공급</a></li>
+          <li><a href="#id-legal">법인과 가맹 규제</a></li>
+          <li><a href="#id-verdict">타당성 판단</a></li>
+        </ol>
+      </li>
+      <li><a href="#sourcing">4. 식자재 현지 조달</a>
+        <ol class="sub">
+          <li><a href="#src-table">품목별 조달표</a></li>
+          <li><a href="#src-price">참고 가격</a></li>
+          <li><a href="#src-octopus">쭈꾸미 종과 공급처</a></li>
+          <li><a href="#src-where">구매처</a></li>
+          <li><a href="#src-import">수입 서류와 BPOM</a></li>
+          <li><a href="#src-verdict">결론과 권고</a></li>
+        </ol>
+      </li>
+      <li><a href="#plan">5. 신규 브랜드 기획안</a>
+        <ol class="sub">
+          <li><a href="#names">브랜드 이름 후보</a></li>
+          <li><a href="#loc-menu">현지화 메뉴</a></li>
+          <li><a href="#sites">후보지별 매장</a></li>
+          <li><a href="#phases">단계별 출시</a></li>
+          <li><a href="#calc">매출 가정</a></li>
+          <li><a href="#next">다음 할 일</a></li>
+        </ol>
+      </li>
+      <li><a href="#sources">출처</a></li>
+    </ol>
+  </nav>
+
+  <main class="content">
+    <div class="print-toc">
+      <h2>목차</h2>
+      <ol>
+        <li><a href="#summary">한눈에 보는 결론</a></li>
+        <li><a href="#brand">쭈나라꾸미 조사</a></li>
+        <li><a href="#domestic">국내 쭈꾸미 브랜드 비교</a></li>
+        <li><a href="#indonesia">인도네시아 한식 시장과 진출 타당성</a></li>
+        <li><a href="#sourcing">식자재 현지 조달</a></li>
+        <li><a href="#plan">신규 브랜드 기획안</a></li>
+        <li><a href="#sources">출처</a></li>
+      </ol>
+    </div>
+
+    <section class="sec" id="summary">
+      <div class="sec-head"><span class="sec-num">00</span><h2>한눈에 보는 결론</h2></div>
+      <hr class="sec-rule">
+      <div class="callout verdict">
+        <span class="k">판단: 조건부 가능</span>
+        <p>반둥 시범 매장은 해볼 만합니다. 다만 쭈나라꾸미를 그대로 가맹으로 들여오기보다, 레시피를 참고한 새 자체 브랜드를 만들고, 할랄 레시피·현지 가격·쭈꾸미 공급을 먼저 검증한 뒤 확장하는 방식이 현실적입니다.</p>
+      </div>
+      <ul class="plain">
+        <li>브랜드 정식 이름은 ‘쭈나라쭈꾸미’가 아니라 ‘쭈나라꾸미’입니다. 가맹본부는 대구 동구의 ㈜청염이고, 2025년 11월에 가맹사업을 시작했습니다. 공정위 기준 가맹점은 1곳입니다.</li>
+        <li>인도네시아 외국 가맹 등록(STPW)은 가맹본부의 5년 사업 경력을 요구합니다. 1년차인 쭈나라꾸미는 이 조건을 맞추기 어렵습니다.</li>
+        <li>한국 가격을 그대로 옮기면 쭈꾸미볶음 12,000원은 약 Rp167,000입니다. 반둥 한식당 식사 메뉴는 Rp33,000~54,000대여서 가격을 크게 낮춰야 합니다.</li>
+        <li>인도네시아산 냉동 베이비 문어는 수출용으로 유통됩니다(호가 kg당 US$3.00~6.90, 미검증). 다만 한국 쭈꾸미와 같은 종인지는 확인이 필요합니다.</li>
+        <li>할랄 주방에서는 맛술(미림)·소주 같은 술 성분을 쓸 수 없습니다. 고추장 소스도 할랄 인증 제품으로 바꿔야 합니다.</li>
+        <li>채소·치즈·참기름·떡·우동·냉동 쭈꾸미는 현지에서 구할 수 있고, 고추장·고춧가루·쌀·당면·물엿은 현지 유통 수입품이나 현지 가공품을 살 수 있습니다. 깻잎·콩나물·할랄 된장은 물량이나 인증 확인이 더 필요합니다.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="brand">
+      <div class="sec-head"><span class="sec-num">01</span><h2>쭈나라꾸미 조사</h2></div>
+      <hr class="sec-rule">
+      <div class="props">
+        <div class="k">브랜드명</div><div>쭈나라꾸미 (공정위 등록 영업표지)</div>
+        <div class="k">가맹본부</div><div>㈜청염, 대표 박철주</div>
+        <div class="k">본사 주소</div><div>대구광역시 동구 동부로30길 102-3, 1208호(신천동)</div>
+        <div class="k">가맹사업 시작</div><div>2025년 11월 8일 (정보공개서 최초 등록 2025.11.06, 최신 2026.04.16)</div>
+        <div class="k">매장 수</div><div>가맹 1, 직영 0 (공정위 2025년 말) / 영업 중 2곳 (경북 1, 대구 1, 공공데이터 집계)</div>
+        <div class="k">알려진 매장</div><div>경북 경산시 삼성현로35길 4 (사정동), 매일 11:00~21:00</div>
+        <div class="k">계약 기간</div><div>최초 2년, 연장 1년</div>
+        <div class="k">해외 매장</div><div>이번 조사에서 확인되지 않음</div>
+      </div>
+      <p class="small">이력: 공정위 연혁상 초기 대표자는 권율식·전정숙이고, 본부 주소는 지금의 경산 매장 주소와 같았습니다. 경산 매장에서 출발해 2025년 11월 대구 법인으로 가맹사업을 시작한 것으로 보입니다(추정).</p>
+
+      <h3 id="fee">가맹 비용 (2026.04.16 정보공개서)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th class="num">금액</th></tr></thead>
+          <tbody>
+            <tr><td>가맹비</td><td class="num">2,200만원</td></tr>
+            <tr><td>교육비</td><td class="num">1,100만원</td></tr>
+            <tr><td>보증금</td><td class="num">500만원</td></tr>
+            <tr><td>기타 (인테리어 33㎡ 1,980만원 포함)</td><td class="num">4,730만원</td></tr>
+            <tr><td><strong>가맹점 부담금 합계</strong></td><td class="num"><strong>8,530만원</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">점포 임대료와 권리금은 빠진 금액입니다. 다른 요약 사이트는 합계를 8,550만원(프차넷)이나 8,100만~9,000만원(오픈데스크)으로 적고 있어, 계약 전에 원문 확인이 필요합니다.</p>
+
+      <h3 id="finance">본사 재무 (2025년)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th class="num">금액</th></tr></thead>
+          <tbody>
+            <tr><td>매출액</td><td class="num">0원</td></tr>
+            <tr><td>영업이익</td><td class="num">-651만원</td></tr>
+            <tr><td>자산</td><td class="num">5,365만원</td></tr>
+            <tr><td>부채</td><td class="num">4,016만원</td></tr>
+            <tr><td>자본</td><td class="num">1,350만원 (부채비율 298%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="menu">메뉴와 가격 (경산 매장)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>메뉴</th><th>구성</th><th class="num">가격</th></tr></thead>
+          <tbody>
+            <tr><td>쭈나라 세트 A</td><td>불쭈꾸미, 쭈나라 피자, 묵사발, 샐러드, 밥 (2인 이상)</td><td class="num">13,900원</td></tr>
+            <tr><td>쭈나라 세트 B</td><td>불쭈꾸미, 치즈퐁듀, 묵사발, 샐러드, 밥 (2인 이상)</td><td class="num">13,900원</td></tr>
+            <tr><td>쭈나라 세트 C</td><td>세트 A에 새우튀김 추가 (2인 이상)</td><td class="num">15,900원</td></tr>
+            <tr><td>쭈꾸미 볶음</td><td>단품</td><td class="num">12,000원</td></tr>
+            <tr><td>쭈꾸미 포장·추가</td><td>밥 제외</td><td class="num">11,000원</td></tr>
+            <tr><td>쭈나라 피자 (3인)</td><td>사이드</td><td class="num">6,000원</td></tr>
+            <tr><td>치즈퐁듀+감자튀김</td><td>사이드</td><td class="num">6,000원</td></tr>
+            <tr><td>수제 돈까스</td><td>아이용</td><td class="num">7,000원</td></tr>
+            <tr><td>만두 8개 / 계란찜</td><td>사이드</td><td class="num">4,000원 / 3,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>콘셉트는 ‘매운 불쭈꾸미 + 맵기를 달래는 피자·치즈퐁듀·묵사발’을 1만원대 세트로 묶은 가성비 가족 외식입니다. 밥에 콩나물·무생채·쭈꾸미를 비벼 깻잎에 싸 먹는 방식이며, 무료 주차와 아기 의자가 있습니다. 다이닝코드 평점은 4.3점(7명)입니다.</p>
+      <div class="pc">
+        <article class="pro"><h4>강점</h4>
+          <ul>
+            <li>1만원대 세트로 가격 부담이 낮음</li>
+            <li>피자·치즈퐁듀·돈까스로 매운 음식을 못 먹는 손님과 아이까지 흡수</li>
+            <li>메뉴가 단순해 주방 교육이 쉬울 가능성</li>
+            <li>본사가 대구에 있어 직접 만나기 쉬움</li>
+          </ul>
+        </article>
+        <article class="con"><h4>약점</h4>
+          <ul>
+            <li>가맹 1년차, 매장 1~2곳으로 검증된 운영 자료가 적음</li>
+            <li>본사 매출 0원, 영업손실, 직원 0명 (2025년)</li>
+            <li>가맹점 평균 매출 미공시</li>
+            <li>맵기 선택이 없다는 후기 (한 가지 맛)</li>
+            <li>해외 진출 경험 없음</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="domestic">
+      <div class="sec-head"><span class="sec-num">02</span><h2>국내 쭈꾸미 브랜드 비교</h2></div>
+      <hr class="sec-rule">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>브랜드</th><th class="num">가맹점</th><th class="num">평균 연매출</th><th class="num">부담금</th><th>대표 가격</th></tr></thead>
+          <tbody>
+            <tr><td>쭈꾸미협동조합</td><td class="num">91</td><td class="num">미공시</td><td class="num">1,300만원</td><td>미확인</td></tr>
+            <tr><td>진돗가비불쭈꾸미</td><td class="num">38</td><td class="num">11억 1,564만원</td><td class="num">1억 6,400만원</td><td>불쭈철판볶음 중 42,000원</td></tr>
+            <tr><td>쭈꾸미도사</td><td class="num">32</td><td class="num">3억 7,450만원</td><td class="num">6,550만원</td><td>1인분 15,000~16,000원</td></tr>
+            <tr><td>쭈나라꾸미</td><td class="num">1</td><td class="num">미공시</td><td class="num">8,530만원</td><td>볶음 12,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>가맹점 수는 2025년 말 공정위 정보공개서 기준입니다. 진돗가비불쭈꾸미는 철판에 볶는 고가 외식형이고, 쭈꾸미도사는 2023년 41곳에서 2025년 32곳으로 줄었습니다(해지율 13.5~15.6%). 오복쭈꾸미, 쭈꾸미블루스, 미쓰쭈꾸미는 이번 조사에서 정보공개서가 확인되지 않았습니다.</p>
+      <div class="chart">
+        <h4>가맹점 평균 연매출 (공시한 브랜드만, 2025년)</h4>
+        <p class="caption">단위: 억원. 쭈나라꾸미는 매출이 공시되지 않아 넣지 않았습니다.</p>
+        <div class="bar-row"><span class="nm">진돗가비불쭈꾸미</span><div class="bar-track"><div class="bar-fill accent" style="width:100%"></div></div><span class="vl">11.16억</span></div>
+        <div class="bar-row"><span class="nm">쭈꾸미도사</span><div class="bar-track"><div class="bar-fill" style="width:33.6%"></div></div><span class="vl">3.75억</span></div>
+      </div>
+      <div class="callout note">
+        <span class="k">국내 원료 사정</span>
+        <p>국내 쭈꾸미 어획량은 2020년 3,327톤에서 2024년 1,748톤으로 47.5% 줄었고, 2024년 수입량은 3만 480톤(전년 대비 10.8% 증가)입니다. 주요 수입처는 베트남, 태국, 중국입니다. 국내 쭈꾸미 식당도 대부분 동남아산 냉동 원료에 기대고 있다는 뜻입니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="indonesia">
+      <div class="sec-head"><span class="sec-num">03</span><h2>인도네시아 한식 시장과 진출 타당성</h2></div>
+      <hr class="sec-rule">
+
+      <h3 id="id-market">시장과 경쟁</h3>
+      <p>2025년 해외 한식 소비자 조사(22개국 1만 1천 명)에서 자카르타는 한식당 만족도와 재방문 의향이 모두 평균보다 높은 도시로 꼽혔습니다. 전체 응답자의 71.7%가 최근 1년 안에 현지 한식당을 가 봤고, 65.1%는 한류 콘텐츠를 본 뒤 한식에 관심이 생겼다고 답했습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>브랜드</th><th>현지 현황</th><th>메모</th></tr></thead>
+          <tbody>
+            <tr><td>Mujigae</td><td>매장 3곳, 배달 매장 61곳</td><td>반둥 Cihampelas Walk 매장, 치마히 배달점 있음. 2017년 한식당 최초 MUI 할랄 인증</td></tr>
+            <tr><td>Kyochon</td><td>자카르타 6곳</td><td>치킨</td></tr>
+            <tr><td>Chir Chir</td><td>4곳 이상</td><td>치킨, 자카르타</td></tr>
+            <tr><td>REDDOG</td><td>체인 (반둥 Braga Citywalk 포함)</td><td>핫도그·떡볶이 길거리 간식</td></tr>
+            <tr><td>Jjuggumi Dosa</td><td>자카르타 Senopati 1곳</td><td>쭈꾸미 전문점. 한국 쭈꾸미도사와의 관계는 미확인</td></tr>
+            <tr><td>Ken Hot Bar</td><td>반둥 Buah Batu (2018 기사)</td><td>매운 베이비 문어, 문어꼬치</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>자카르타에는 이미 쭈꾸미 전문점이 있지만, 반둥·치마히에서 쭈꾸미를 주메뉴로 한 식당은 이번 조사에서 노점형(Ken Hot Bar) 외에는 찾지 못했습니다.</p>
+      <div class="chart">
+        <h4>반둥 한식 가격과 한국 메뉴 환산</h4>
+        <p class="caption">환산 기준: 1원 = Rp13.956 (open.er-api.com, 2026년 12월 6일). 막대는 각 구간 상단에 맞춤.</p>
+        <div class="bar-row"><span class="nm">Mujigae 떡볶이</span><div class="bar-track"><div class="bar-fill" style="width:18.5%"></div></div><span class="vl">Rp35,910</span></div>
+        <div class="bar-row"><span class="nm">Mujigae 비빔밥</span><div class="bar-track"><div class="bar-fill" style="width:26.0%"></div></div><span class="vl">Rp33,637~50,381</span></div>
+        <div class="bar-row"><span class="nm">Korean House</span><div class="bar-track"><div class="bar-fill" style="width:27.8%"></div></div><span class="vl">Rp42,000~54,000</span></div>
+        <div class="bar-row"><span class="nm">쭈나라 볶음 환산</span><div class="bar-track"><div class="bar-fill accent" style="width:86.1%"></div></div><span class="vl">Rp167,000</span></div>
+        <div class="bar-row"><span class="nm">쭈나라 세트 환산</span><div class="bar-track"><div class="bar-fill accent" style="width:100%"></div></div><span class="vl">Rp194,000</span></div>
+      </div>
+
+      <h3 id="id-halal">할랄</h3>
+      <ul class="plain">
+        <li>중·대형 사업자의 식음료는 2024년 10월 18일부터 할랄 인증이 의무입니다(PP 40/2026도 이 일정은 그대로 둠).</li>
+        <li>소규모(UMK) 식음료는 2028년 10월 17일까지 유예됐고, 해외산 식음료 제품은 2028년 10월 18일부터 의무가 시작됩니다.</li>
+        <li>LPPOM MUI는 미림, 사케, 앙치우(중국 요리술), 맥주, 와인 등을 ‘카마르’로 보아, 조금만 넣어도 할랄 인증을 받을 수 없다고 안내합니다. 쭈꾸미 양념에서 맛술·소주를 빼야 합니다.</li>
+        <li>할랄 고추장은 현지에서 구할 수 있습니다(예: Bibigo HL 고추장, 인증번호 00060136631221로 소개됨. 포장마다 할랄 표시 확인 필요).</li>
+        <li>돼지고기 메뉴(삼겹, 쭈삼 등)는 뺍니다. 참고로 후보지 1의 Korean House는 돼지고기 메뉴가 있어 할랄 식당이 아닙니다.</li>
+      </ul>
+
+      <h3 id="id-supply">쭈꾸미 공급</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td>현지 이름</td><td>Gurita bayi / baby octopus (냉동 IQF, 손질 통마리)</td></tr>
+            <tr><td>규격</td><td>kg당 마릿수 10~20, 20~40, 40~60 (20~40은 마리당 약 25~50g)</td></tr>
+            <tr><td>수출 호가</td><td>kg당 US$3.00~6.90 FOB (판매 게시물 기준, 미검증)</td></tr>
+            <tr><td>출항 항구</td><td>수라바야, 자카르타, 발리 베노아</td></tr>
+            <tr><td>HS 코드</td><td>0307.52 (냉동 문어)</td></tr>
+            <tr><td>주문 준비 기간</td><td>표준 2~4주</td></tr>
+            <tr><td>수급 계절</td><td>2분기~4분기 초가 비교적 안정, 큰 규격은 우기에 먼저 부족</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>반둥의 Ken Hot Bar는 2018년에 한 달 300~500kg을 일부 수입, 일부 마겔랑·수라바야·브카시에서 받아 썼습니다. 현지 조달은 가능하지만, 한국 쭈꾸미(주꾸미)와 같은 종인지, 식감이 맞는지는 샘플로 확인해야 합니다(미검증).</p>
+
+      <h3 id="id-legal">법인과 가맹 규제</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td>업종 코드</td><td>KBLI 56101 (식당)</td></tr>
+            <tr><td>외국인 지분</td><td>100% 외국인 지분 가능 (제한 업종 아님)</td></tr>
+            <tr><td>외국인 법인(PT PMA) 최소 투자</td><td>Rp100억 초과, 토지·건물 제외, 시·군 1곳 기준 (약 7.2억원)</td></tr>
+            <tr><td>최소 납입자본</td><td>법인당 Rp25억 (약 1.8억원)</td></tr>
+            <tr><td>필수 인허가</td><td>NIB, 사업 표준 인증, 위생 인증(SLHS), 외국인 고용 시 RPTKA</td></tr>
+            <tr><td>가맹 등록 (STPW)</td><td>OSS로 등록. 가맹본부 5년 이상 사업 경력, 수익성 입증 필요</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>외국 법인으로 식당 1곳을 열려면 투자 규모 기준(약 7.2억원)이 부담이 됩니다. 현지 파트너 법인을 통하는 방식도 있지만, 지분·계약 구조는 현지 법률 자문이 필요합니다. 온나무 현지 법인 보유 여부는 이 보고서에서 확인하지 않았습니다.</p>
+
+      <h3 id="id-verdict">타당성 판단</h3>
+      <div class="pc">
+        <article class="pro"><h4>기회</h4>
+          <ul>
+            <li>자카르타 한식당 만족도·재방문 의향이 평균 이상</li>
+            <li>인도네시아는 매운 음식에 익숙하고 해산물 소비가 많음 (일반 인식, 수치 미확인)</li>
+            <li>반둥·치마히에는 쭈꾸미 전문 식당이 거의 없음</li>
+            <li>원료를 현지에서 살 수 있어 한국보다 원가가 낮을 가능성</li>
+            <li>Cargo Cafe를 이미 확보해 시범 운영 비용이 작음</li>
+          </ul>
+        </article>
+        <article class="con"><h4>위험</h4>
+          <ul>
+            <li>할랄 레시피 재설계와 인증 비용·기간</li>
+            <li>한국 가격의 3분의 1 수준으로 낮춰야 함</li>
+            <li>외국 법인 투자 기준과 가맹 등록 5년 요건</li>
+            <li>현지 쭈꾸미의 종·규격·품질 불확실</li>
+            <li>Mujigae 등 기존 한식 체인의 배달망이 촘촘함</li>
+          </ul>
+        </article>
+      </div>
+      <div class="callout verdict">
+        <span class="k">결론</span>
+        <p>시범 매장 1곳(Cargo Cafe)은 진행할 만합니다. 쭈나라꾸미는 ‘가맹 도입’보다 ‘레시피·기술 제휴’ 대상으로 보고, 새 브랜드로 3개월 시범 후 확장 여부를 정하는 것을 권합니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="sourcing">
+      <div class="sec-head"><span class="sec-num">04</span><h2>식자재 현지 조달</h2></div>
+      <hr class="sec-rule">
+      <div class="callout verdict">
+        <span class="k">결론: 대부분 구할 수 있지만, 쭈꾸미 품질과 소스 할랄이 관건</span>
+        <p>채소·치즈·참기름·떡·우동·냉동 쭈꾸미는 현지에서 구할 수 있습니다. 고추장·고춧가루·쌀·당면·물엿은 현지 유통 제품이 있습니다. 깻잎·콩나물·된장·한국식 간장은 물량이나 할랄 확인이 더 필요합니다. 한국에서 직접 들여오지 않아도 시범 운영은 가능해 보입니다(판단).</p>
+      </div>
+      <p class="small">가격은 2026년 12월 4~6일에 확인한 온라인 판매 게시 가격과 반둥군 시장 평균가입니다. 판매자·시기에 따라 달라지며, 대량 구매가는 따로 견적을 받아야 합니다.</p>
+
+      <h3 id="src-table">품목별 조달표</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>품목</th><th>조달</th><th>할랄·브랜드 메모</th></tr></thead>
+          <tbody>
+            <tr><td>쭈꾸미(베이비 문어)</td><td><span class="tag tag-local">현지 생산 가능</span> <span class="tag tag-check">종 확인 필요</span></td><td>냉동 통마리 유통, 한국 쭈꾸미와 같은 종인지 미확인</td></tr>
+            <tr><td>고춧가루</td><td><span class="tag tag-import">현지 가공품 구매 가능</span></td><td>Java Super Food 제품이 MUI 할랄 표기(판매자 설명). 원료 원산지는 미확인</td></tr>
+            <tr><td>고추장</td><td><span class="tag tag-import">수입·현지 포장 구매 가능</span></td><td>Sempio(BPJPH ID00410001337310223), Chung Jung One, RED1, Gungjung, Java Super Food가 할랄 표기</td></tr>
+            <tr><td>된장</td><td><span class="tag tag-hard">구하기 어려움</span></td><td>Mokgo Food가 MUI 할랄 보도(2021). Sempio 된장은 할랄 컬렉션에 있으나 카탈로그에 증류주 표기가 있어 BPJPH 조회 필요</td></tr>
+            <tr><td>간장</td><td><span class="tag tag-check">한국식은 비할랄 많음</span></td><td>Sempio Jin S는 알코올 포함(비할랄 표기), Chung Jung One 조림용도 비할랄. 현지 간장(kecap asin)으로 대체 검토</td></tr>
+            <tr><td>참기름</td><td><span class="tag tag-local">현지 생산 가능</span></td><td>ABC(BPJPH ID00410000054900720), Minyak Wijen 58 등 15개 브랜드가 BPJPH 등록. Ottogi는 할랄 증거를 찾지 못함</td></tr>
+            <tr><td>통깨</td><td><span class="tag tag-na">미조사</span></td><td>가격·인증 확인 안 함</td></tr>
+            <tr><td>마늘·생강·대파</td><td><span class="tag tag-local">현지 생산</span></td><td>마늘(bawang putih), 대파 비슷한 daun bawang. 생강은 가격 미확인</td></tr>
+            <tr><td>배추·양배추</td><td><span class="tag tag-local">현지 생산</span></td><td>배추(sawi putih), 양배추(kol)</td></tr>
+            <tr><td>깻잎</td><td><span class="tag tag-check">소규모 재배 · 물량 제한</span></td><td>수입이 소량 있고 재배는 막 시작 단계라는 설명. 반둥 Fam Organic, 수카부미 농가 판매</td></tr>
+            <tr><td>콩나물</td><td><span class="tag tag-check">미확인</span></td><td>현지 tauge는 보통 숙주(녹두나물)라 한국 콩나물과 다를 수 있음(일반 상식, 미검증)</td></tr>
+            <tr><td>쌀 (한국 단립종)</td><td><span class="tag tag-import">수입품 구매 가능</span></td><td>Taeyangssal을 할랄·김밥용으로 판매하는 글이 있음. 현지 중립미는 따로 존재</td></tr>
+            <tr><td>떡볶이 떡</td><td><span class="tag tag-local">현지 생산 가능</span></td><td>VerinaStore 100% 할랄 표기, Mujigae Tteok 1kg 할랄 표기</td></tr>
+            <tr><td>우동</td><td><span class="tag tag-local">현지 생산 가능</span></td><td>Shimadaya 냉동 우동 할랄, Namchow 사누키 우동 할랄</td></tr>
+            <tr><td>당면</td><td><span class="tag tag-import">수입품 구매 가능</span></td><td>Korean Vermicelli 할랄 표기 제품, Haepyo 당면</td></tr>
+            <tr><td>치즈 (모짜렐라)</td><td><span class="tag tag-local">현지 생산 가능</span></td><td>KPBS 팡알렝안 모짜렐라가 할랄·BPOM 표기. 수입 소분품도 다수 할랄 표기</td></tr>
+            <tr><td>마요네즈</td><td><span class="tag tag-na">미조사</span></td><td>가격·인증 확인 안 함</td></tr>
+            <tr><td>물엿·올리고당</td><td><span class="tag tag-import">수입·현지 시럽 구매 가능</span></td><td>CJ Beksul 옥수수시럽, 현지 글루코스 시럽(Decotatoo는 할랄·BPOM 표기). 올리고당 자체는 미확인</td></tr>
+            <tr><td>맛술 대체</td><td><span class="tag tag-import">수입품 구매 가능</span></td><td>Kikkoman 일본식 스위트 쿠킹 소스가 MUI 할랄(00060078940916), Yokoi 무알코올 조미료도 있음</td></tr>
+            <tr><td>김치·반찬</td><td><span class="tag tag-local">현지 생산 구매 가능</span></td><td>Mu Gung Hwa, Ommason, Mujigae 김치가 MUI 할랄 표기(옛 MUI 번호라 BPJPH 재확인 필요)</td></tr>
+            <tr><td>일회용품·포장</td><td><span class="tag tag-na">미조사</span></td><td>이번 조사에서 다루지 않음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">할랄 번호 중 옛 MUI 번호는 2019년 10월 이후 BPJPH 번호로 바뀌었을 수 있어, 실제 구매 전 BPJPH ‘할랄 제품 조회’에서 확인해야 합니다.</p>
+
+      <h3 id="src-price">참고 가격</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>품목·규격</th><th class="num">가격 (Rp)</th><th>출처</th></tr></thead>
+          <tbody>
+            <tr><td>냉동 베이비 문어 1kg</td><td class="num">60,000~85,000</td><td>Seafood22, Kampung Udang, RUM Seafood</td></tr>
+            <tr><td>고춧가루 1kg</td><td class="num">113,500~136,670</td><td>Tokopedia 판매자</td></tr>
+            <tr><td>고추장 1kg (RED1 / Java Super Food / Gungjung / Sempio)</td><td class="num">53,000 / 71,500 / 76,800 / 110,000</td><td>Tokopedia</td></tr>
+            <tr><td>고추장 500g (Chung Jung One)</td><td class="num">64,800</td><td>Tokopedia</td></tr>
+            <tr><td>참기름 ABC 1L</td><td class="num">209,900~210,000</td><td>Koperasi Agro Pangan Semar, Monotaro</td></tr>
+            <tr><td>마늘 1kg</td><td class="num">32,000</td><td>반둥군 물가정보(2026-12-06)</td></tr>
+            <tr><td>대파(daun bawang) 1kg</td><td class="num">20,571</td><td>반둥군 물가정보(2026-12-06)</td></tr>
+            <tr><td>배추 1kg / 양배추 1kg</td><td class="num">9,143 / 11,143</td><td>반둥군 물가정보(2026-12-06)</td></tr>
+            <tr><td>깻잎 농가 판매 1kg / 수경재배 1kg</td><td class="num">40,000 / 120,000</td><td>Radar Sukabumi, detikFinance</td></tr>
+            <tr><td>깻잎 10~15장</td><td class="num">8,500</td><td>Fam Organic (반둥)</td></tr>
+            <tr><td>한국 단립종 쌀 1kg (Taeyangssal)</td><td class="num">40,500~54,850</td><td>AEON Raisa, Tokopedia</td></tr>
+            <tr><td>현지 중립미 1kg</td><td class="num">14,286</td><td>반둥군 물가정보(2026-12-06)</td></tr>
+            <tr><td>떡볶이 떡 1kg (현지 / 한국산 Hansang)</td><td class="num">37,000~53,000 / 97,900~100,900</td><td>Tokopedia, H Mart Indonesia</td></tr>
+            <tr><td>냉동 우동 1kg (Shimadaya)</td><td class="num">55,500</td><td>Tokopedia</td></tr>
+            <tr><td>당면 1kg (할랄 표기 / Haepyo)</td><td class="num">75,900~82,800 / 169,000</td><td>Tokopedia</td></tr>
+            <tr><td>모짜렐라 1kg (KPBS 현지 / 수입 소분)</td><td class="num">97,500 / 120,000~182,000</td><td>Sokoguru, Tokopedia</td></tr>
+            <tr><td>CJ Beksul 옥수수시럽 700g / 1.2kg</td><td class="num">34,312 / 82,900</td><td>Titan Baking, H Mart Indonesia</td></tr>
+            <tr><td>글루코스 시럽 1kg (Brix 85 / Decotatoo)</td><td class="num">20,000 / 93,400</td><td>Deli Sentosa Prima, Sygna Ingredients</td></tr>
+            <tr><td>Sempio Jin S 간장 1.7L (비할랄)</td><td class="num">124,900</td><td>H Mart Indonesia</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">쌀은 한국 단립종이 현지 중립미의 약 2.8~3.8배, 고추장은 브랜드에 따라 약 2배까지 차이 납니다(위 표로 계산한 값). 맛과 할랄 표기를 같이 비교해서 고르는 것이 좋습니다.</p>
+
+      <h3 id="src-octopus">쭈꾸미 종과 공급처</h3>
+      <ul class="plain">
+        <li>인도네시아에서 가장 많이 수출되는 문어는 Octopus cyanea(큰 파란 문어)로, 주로 소규모 어민이 잡습니다. ‘베이비 문어’는 Amphioctopus 종류(A. aegina, A. fangsiao, A. membranaceus 등)를 가리킵니다.</li>
+        <li>FishSource에 ‘Webfoot octopus - Indonesian waters’ 어업 페이지가 있습니다. 한국 쭈꾸미와 같은 종이 현지에서 어느 정도 잡히는지는 종별 어획 기록이 없어 확인하지 못했습니다(미검증).</li>
+        <li>국내 유통 냉동품은 위 표처럼 kg당 Rp60,000~85,000이고, 자카르타 10kg 블록 호가는 Rp27,500(규격 불명)입니다. 규격과 단위가 달라 직접 비교는 어렵습니다.</li>
+        <li>신선품보다 냉동 IQF가 일반적입니다. 대량 주문은 표준 2~4주 걸립니다(앞의 ‘쭈꾸미 공급’ 참고).</li>
+        <li>한국에서 들여오는 방법은 현실성이 낮습니다. 한국도 쭈꾸미를 베트남·태국·중국에서 수입하며, 2024년 수입량이 3만 480톤입니다. 대신 베트남·태국산을 인도네시아로 들이는 방법이 있는데, 인도네시아 수산물 수입 규정(검역·허가)은 이번에 확인하지 못했습니다.</li>
+        <li>시범 전에 현지 공급처 2~3곳의 샘플을 받아 식감, 크기, 해동 후 손실(퍼지)을 비교하세요.</li>
+      </ul>
+
+      <h3 id="src-where">구매처</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>지역</th><th>매장</th><th>메모</th></tr></thead>
+          <tbody>
+            <tr><td>반둥</td><td>Mu Gung Hwa Korean Supermarket</td><td>Jl. Lemahnendeut No.8A, Sukajadi. 소스·냉동·김치, 2층에서 주류 판매</td></tr>
+            <tr><td>반둥</td><td>Lotte Mart</td><td>Festival City Link, Jl. Peta No.241 (BEC 지점도 있음). 개별 제품 할랄 확인 필요</td></tr>
+            <tr><td>반둥</td><td>Setiabudi Supermarket</td><td>Jl. Dr. Setiabudi No.42-43. 수입 식품 취급</td></tr>
+            <tr><td>반둥</td><td>Papaya Fresh Gallery</td><td>Jl. Sukaasih No.1. 한국 소스·간식 취급</td></tr>
+            <tr><td>자카르타</td><td>K-Mart</td><td>Wijaya Grand Centre, Dharmawangsa. 돼지고기 제품은 별도 표시</td></tr>
+            <tr><td>자카르타</td><td>Mu Gung Hwa</td><td>Senayan, Dharmawangsa 지점</td></tr>
+            <tr><td>자카르타</td><td>New Seoul</td><td>Jl. Wijaya I No.53</td></tr>
+            <tr><td>온라인</td><td>Tokopedia, H Mart Indonesia</td><td>Java Super Food는 탕그랑 외에 치마히(Cimahi) 발송 판매자 표시도 있음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">매장 정보는 2020~2023년 기사 기준이라 영업 여부와 주소는 방문 전에 확인해야 합니다. 식당용 대량 구매(B2B)는 Tokopedia·Shopee 도매, 유통업체, 직접 거래 조건을 따로 알아보지 못했습니다(미조사).</p>
+
+      <h3 id="src-import">수입 서류와 BPOM</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>내용</th></tr></thead>
+          <tbody>
+            <tr><td>수입 가공식품 등록</td><td>BPOM ‘ML’ 번호. 신청자는 수입업체이며 수입 허가, 한국 제조사의 지정서(LoA, 공증·상공회의소·대사관 등 인증), SMKPO 인증이 필요</td></tr>
+            <tr><td>제조사 서류</td><td>GMP, HACCP, ISO 22000 또는 정부 감사 증명서</td></tr>
+            <tr><td>반입 승인</td><td>가공식품은 SKI Post Border가 필요. 1회 반입에만 유효하고, 반출 승인 후 7일 안에 받아야 함</td></tr>
+            <tr><td>현지 생산 등록</td><td>BPOM ‘MD’ 번호. NPWP, NIB, CPPOB 인증 필요</td></tr>
+            <tr><td>할랄</td><td>해외산 식음료는 2028년 10월 18일부터 의무. 그 전에도 판매처에서 할랄 표기를 요구하기 쉬움</td></tr>
+            <tr><td>적용 범위</td><td>이 등록 규정은 소매 소포장 가공식품 기준. 식당 내부용 대용량 원료에 어떻게 적용되는지는 확인하지 못함</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>한국 소스를 직접 수입하려면 수입업체 지위와 서류 절차를 거쳐야 합니다. 시범 매장 단계에서는 이미 등록·할랄 표기를 마친 현지 유통품을 쓰는 편이 서류 부담이 작습니다(판단).</p>
+
+      <h3 id="src-verdict">결론과 권고</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>구분</th><th>품목</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tag tag-local">현지에서 조달</span></td><td>마늘, 생강, 대파, 배추, 양배추, 치즈, 참기름, 떡볶이 떡, 우동, 냉동 쭈꾸미</td></tr>
+            <tr><td><span class="tag tag-import">수입품·현지 가공품 구매</span></td><td>고추장, 고춧가루, 한국 쌀, 당면, 물엿, 맛술 대체 소스, 김치</td></tr>
+            <tr><td><span class="tag tag-check">추가 확인 필요</span></td><td>깻잎(물량), 콩나물, 할랄 된장, 한국식 간장, 마요네즈, 통깨, 일회용품</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pc">
+        <article class="pro"><h4>좋은 점</h4>
+          <ul>
+            <li>핵심 소스인 고추장·고춧가루에 할랄 표기 제품이 여럿 있어 시범 운영이 가능</li>
+            <li>채소·치즈·참기름·떡·우동은 현지 가격이 합리적</li>
+            <li>반둥에 한국 식품점이 여러 곳 있어 샘플 구하기 쉬움</li>
+          </ul>
+        </article>
+        <article class="con"><h4>위험</h4>
+          <ul>
+            <li>쭈꾸미 종·규격 불확실이 가장 큰 변수</li>
+            <li>한국 단립종 쌀 등 수입품은 현지 대체품보다 2~4배 비쌈</li>
+            <li>깻잎·콩나물은 물량과 품질이 들쭉날쭉할 수 있음(추정)</li>
+            <li>식당에서 쓰는 소스에 술 성분이 들어 있으면 할랄 인증이 막힘</li>
+          </ul>
+        </article>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>비교 항목</th><th>한국 제조 후 수출</th><th>현지 위탁생산</th></tr></thead>
+          <tbody>
+            <tr><td>서류</td><td>ML 등록, LoA, SMKPO, GMP 증명, 반입마다 SKI</td><td>MD 등록, CPPOB, 현지 공장 계약</td></tr>
+            <tr><td>할랄</td><td>해외산 식음료 할랄 의무 2028년 10월부터. 한국 공장 인증 경로 필요</td><td>현지 할랄 인증 공장 이용 가능</td></tr>
+            <tr><td>맛 재현</td><td>본사 레시피에 가장 가깝게 유지</td><td>레시피 이전·품질 관리 필요</td></tr>
+            <tr><td>소량 시범</td><td>서류 부담이 큼</td><td>최소 주문량 확인 필요</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">위 비교는 규정 조사에서 나온 서류 요건을 바탕으로 한 판단이며, 원가와 최소 주문량 견적은 받지 못했습니다.</p>
+      <div class="callout verdict">
+        <span class="k">권고</span>
+        <p>시범 단계는 현지에서 이미 유통되는 할랄 표기 고추장·고춧가루로 레시피를 새로 맞추고, 쭈꾸미 샘플부터 확보하세요. 정식 매장 단계에서는 베이스 소스를 현지 위탁생산 후 BPOM 등록과 할랄 인증을 받는 방식을 먼저 검토하고, 한국 제조 수출은 쭈나라꾸미 본사와의 제휴 조건과 최소 물량이 정해진 뒤에 비교하세요.</p>
+      </div>
+      <ol class="plain">
+        <li><strong>쭈꾸미 샘플 확보</strong> — 현지 공급처 2~3곳에서 규격별 샘플을 받아 식감과 해동 후 손실을 확인</li>
+        <li><strong>할랄 소스 시제품</strong> — RED1, Sempio, Chung Jung One, Gungjung 등 고추장을 맛 비교하고 BPJPH 조회로 인증 확인</li>
+        <li><strong>깻잎·콩나물 대체안</strong> — 반둥·수카부미 농가 물량 확인, 안 되면 상추·양배추 쌈이나 숙주로 메뉴 조정</li>
+        <li><strong>B2B 가격 견적</strong> — Mu Gung Hwa, Lotte Mart, 온라인 도매에서 월 사용량 기준 견적 받기</li>
+        <li><strong>수산물 수입 규정 확인</strong> — 베트남·태국산을 쓸 경우 수입 허가와 검역 절차를 수입업체나 현지 컨설턴트에게 확인</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="plan">
+      <div class="sec-head"><span class="sec-num">05</span><h2>신규 브랜드 기획안</h2></div>
+      <hr class="sec-rule">
+      <div class="props">
+        <div class="k">포지셔닝</div><div>반둥에서 가장 먼저 떠오르는 ‘매운 한국 쭈꾸미 한상’, 할랄 인증</div>
+        <div class="k">핵심 고객</div><div>K-드라마·K-팝을 즐기는 20~30대, 대학생, 주말 가족 외식</div>
+        <div class="k">차별점</div><div>맵기 5단계, 치즈·튀김으로 매운맛 조절, 2~4인 나눠 먹는 세트</div>
+        <div class="k">쭈나라꾸미와의 관계</div><div>레시피·운영 노하우 제휴(라이선스) 협의 대상, 이름은 새로 만듦</div>
+      </div>
+
+      <h3 id="names">브랜드 이름 후보</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>이름</th><th>뜻</th><th>확인할 점</th></tr></thead>
+          <tbody>
+            <tr><td>JJUKKU</td><td>쭈꾸미를 짧고 부르기 쉽게</td><td>인도네시아(PDKI)·한국(KIPRIS) 상표 검색</td></tr>
+            <tr><td>Gurita Seoul</td><td>현지어 ‘문어’ + 서울</td><td>현지인이 바로 이해, 상표 검색</td></tr>
+            <tr><td>Jju-Pedas</td><td>쭈 + 인도네시아어 ‘맵다’</td><td>발음 테스트, 상표 검색</td></tr>
+            <tr><td>Merah Jju</td><td>빨간 쭈꾸미</td><td>상표 검색</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">모든 이름은 상표 등록 여부를 아직 확인하지 않았습니다.</p>
+
+      <h3 id="loc-menu">현지화 메뉴 (안)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>메뉴</th><th>구성</th><th class="num">가격대 (추정)</th></tr></thead>
+          <tbody>
+            <tr><td>쭈꾸미 덮밥</td><td>1인 식사, 배달용, 맵기 0~5단계</td><td class="num">Rp45,000~60,000</td></tr>
+            <tr><td>쭈꾸미 볶음 한상 2인</td><td>볶음, 밥, 김가루, 콩나물, 계란찜</td><td class="num">Rp150,000~190,000</td></tr>
+            <tr><td>쭈꾸미+치즈퐁듀 세트 3~4인</td><td>볶음, 치즈퐁듀, 감자튀김, 주먹밥</td><td class="num">Rp240,000~300,000</td></tr>
+            <tr><td>쭈꾸미+소고기 차돌</td><td>쭈삼(돼지) 대신 할랄 소고기</td><td class="num">Rp190,000~230,000</td></tr>
+            <tr><td>튀김 사이드</td><td>새우튀김, 오징어튀김, 치킨</td><td class="num">Rp25,000~45,000</td></tr>
+            <tr><td>음료</td><td>아이스티, 식혜, 유자차</td><td class="num">Rp15,000~30,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>가격대는 반둥 한식당 가격(Rp33,000~54,000)을 기준으로 잡은 추정치이며, 시범 기간에 조정합니다. 양념은 맛술·소주 없이 할랄 고추장으로 다시 만듭니다.</p>
+
+      <h3 id="sites">후보지별 매장 형태</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>후보지</th><th>위치</th><th>추천 형태</th></tr></thead>
+          <tbody>
+            <tr><td>Cargo Cafe (확보)</td><td>치마히 북부 Citeureup</td><td>카페 안 시범 메뉴 5~7개 + 배달앱 입점</td></tr>
+            <tr><td>후보 1: Korean House 일대</td><td>반둥 북부 Sukajadi, 주차 가능</td><td>가족·단체용 정식 매장 (2호점 후보)</td></tr>
+            <tr><td>후보 2: Braga Citywalk</td><td>반둥 중심 Jl. Braga 쇼핑몰</td><td>덮밥·소형 세트 위주 소형 매장</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>후보 1 링크는 기존 한식당 Korean House(Jl. Sukajadi No.175), 후보 2 링크는 Braga Citywalk 안의 REDDOG 매장을 가리킵니다. 실제로 빈 점포가 있는지, 임대 조건은 어떤지는 현장 확인이 필요합니다. 치마히 Cibabat에는 Mujigae 배달점이 있어 배달 경쟁을 감안해야 합니다.</p>
+
+      <h3 id="phases">단계별 출시 계획</h3>
+      <ol class="timeline">
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>0단계 검증 (1~2개월)</h4>
+          <p>현지 쭈꾸미 샘플 확보, 할랄 양념 시험, 상표 검색, 법인·지분 구조 법률 자문, 쭈나라꾸미 본사와 제휴 조건 협의</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>1단계 시범 (3개월)</h4>
+          <p>Cargo Cafe에서 메뉴 5~7개로 운영, GoFood·GrabFood·ShopeeFood 입점, 객단가·재주문율·맵기 선호 기록</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>2단계 반둥 정식 매장</h4>
+          <p>시범 결과가 좋으면 Sukajadi 또는 Braga에 단독 매장, 할랄 인증 완료</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>3단계 확장</h4>
+          <p>자카르타 수도권 진출 검토. 가맹(STPW)은 5년 경력 요건 때문에 장기 과제</p>
+        </li>
+      </ol>
+
+      <h3 id="calc">매출 가정</h3>
+      <p>아래 숫자는 가정값이며 실제 자료가 아닙니다. 값을 바꾸면 월 매출이 다시 계산됩니다. 임대료·인건비·투자비는 현장 견적을 받은 뒤 채워야 합니다. 환율은 1원 = Rp13.956입니다.</p>
+      <div class="calc">
+        <div class="calc-controls">
+          <div class="calc-grid">
+            <div>
+              <label for="chk">객단가 (Rp, 가정)</label>
+              <input id="chk" type="text" inputmode="numeric" value="60,000" aria-label="객단가 루피아">
+            </div>
+            <div>
+              <label for="cov">하루 손님 수 (가정)</label>
+              <input id="cov" type="text" inputmode="numeric" value="60" aria-label="하루 손님 수">
+            </div>
+            <div>
+              <label for="days">월 영업일 (가정)</label>
+              <input id="days" type="text" inputmode="numeric" value="30" aria-label="월 영업일">
+            </div>
+          </div>
+          <div class="calc-out">
+            <div><div class="k">월 매출 (루피아)</div><div class="v" id="outIdr">Rp108,000,000</div></div>
+            <div><div class="k">월 매출 (원화 환산)</div><div class="v" id="outKrw">약 774만원</div></div>
+            <div><div class="k">식재료비 35% 가정 시</div><div class="v" id="outFood">Rp37,800,000</div></div>
+          </div>
+        </div>
+        <div class="calc-static">
+          <p class="small" style="margin:0 0 8px">인쇄용 기본 가정 (객단가 Rp60,000, 하루 60명, 30일)</p>
+          <div class="table-wrap" style="margin:0;border:0">
+            <table>
+              <thead><tr><th>항목</th><th class="num">값</th><th>비고</th></tr></thead>
+              <tbody>
+                <tr><td>객단가</td><td class="num">Rp60,000</td><td>가정</td></tr>
+                <tr><td>하루 손님 수</td><td class="num">60명</td><td>가정</td></tr>
+                <tr><td>월 영업일</td><td class="num">30일</td><td>가정</td></tr>
+                <tr><td>월 매출 (루피아)</td><td class="num">Rp108,000,000</td><td>60,000 × 60 × 30</td></tr>
+                <tr><td>월 매출 (원화 환산)</td><td class="num">약 774만원</td><td>1원 = Rp13.956 기준, 반올림</td></tr>
+                <tr><td>식재료비 35% 가정 시</td><td class="num">Rp37,800,000</td><td>가정 비율</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <h3 id="next">다음 할 일</h3>
+      <ol class="plain">
+        <li>반둥 현지에서 쭈꾸미(베이비 문어) 샘플과 kg당 단가 받기</li>
+        <li>Cargo Cafe 주방 설비와 시범 운영 조건 확인</li>
+        <li>후보 1·2 위치의 빈 점포와 임대 조건 확인</li>
+        <li>쭈나라꾸미 본사(㈜청염)에 레시피 제휴 가능 여부 문의</li>
+        <li>브랜드 이름 상표 검색 (PDKI, KIPRIS)</li>
+        <li>현지 법률 자문: 법인 형태, 할랄 인증 경로, 투자 기준</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-head"><span class="sec-num">06</span><h2>출처</h2></div>
+      <hr class="sec-rule">
+      <p class="small">아래 주소는 보고서 작성 당시(2026.12.06) 확인한 공개 자료입니다. 일부 온라인 판매 가격은 그날의 게시 가격입니다.</p>
+      <ol class="sources">
+        <li><span class="t">쭈나라꾸미 정보공개서 요약</span> <span class="m">(점포가이드)</span><a href="https://jumpo.shop/%ec%ad%88%eb%82%98%eb%9d%bc%ea%be%b8%eb%af%b8-%ed%94%84%eb%9e%9c%ec%b0%a8%ec%9d%b4%ec%a6%88-%ec%a0%95%eb%b3%b4%ea%b3%b5%ea%b0%9c%ec%84%9c-%ec%9a%94%ec%95%bd/">https://jumpo.shop/쭈나라꾸미-프랜차이즈-정보공개서-요약/</a></li>
+        <li><span class="t">쭈나라꾸미 본부·연혁</span> <span class="m">(프차넷)</span><a href="https://pchanet.kr/brand/BRD_20251326">https://pchanet.kr/brand/BRD_20251326</a></li>
+        <li><span class="t">쭈나라꾸미 영업 매장 수</span> <span class="m">(창업반장)</span><a href="https://changban.co.kr/brand/%EC%AD%88%EB%82%98%EB%9D%BC%EA%BE%B8%EB%AF%B8">https://changban.co.kr/brand/쭈나라꾸미</a></li>
+        <li><span class="t">쭈나라꾸미 메뉴·후기</span> <span class="m">(다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=OOgAc0WRetXX">https://www.diningcode.com/profile.php?rid=OOgAc0WRetXX</a></li>
+        <li><span class="t">쭈꾸미도사 정보공개서 요약</span> <span class="m">(점포가이드)</span><a href="https://jumpo.shop/%ec%ad%88%ea%be%b8%eb%af%b8%eb%8f%84%ec%82%ac-%ed%94%84%eb%9e%9c%ec%b0%a8%ec%9d%b4%ec%a6%88-%ec%a0%95%eb%b3%b4%ea%b3%b5%ea%b0%9c%ec%84%9c-%ec%9a%94%ec%95%bd/">https://jumpo.shop/쭈꾸미도사-프랜차이즈-정보공개서-요약/</a></li>
+        <li><span class="t">한식 프랜차이즈 비교 (쭈꾸미협동조합 등)</span> <span class="m">(창업비용)</span><a href="https://franchise.manuz.com/category/%ED%95%9C%EC%8B%9D">https://franchise.manuz.com/category/한식</a></li>
+        <li><span class="t">한식 프랜차이즈 매출 순위 (진돗가비불쭈꾸미)</span> <span class="m">(점포가이드)</span><a href="https://jumpo.shop/franchise-ranking/korean-food/">https://jumpo.shop/franchise-ranking/korean-food/</a></li>
+        <li><span class="t">진돗가비불쭈꾸미 메뉴</span> <span class="m">(다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=87kfOMto5EmA">https://www.diningcode.com/profile.php?rid=87kfOMto5EmA</a></li>
+        <li><span class="t">쭈꾸미도사 가격</span> <span class="m">(다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=V1705a1JUwdD">https://www.diningcode.com/profile.php?rid=V1705a1JUwdD</a></li>
+        <li><span class="t">주꾸미 어획량 감소와 수입 증가</span> <span class="m">(세계일보, 2025-05-08)</span><a href="https://www.segye.com/newsView/20250507516199">https://www.segye.com/newsView/20250507516199</a></li>
+        <li><span class="t">2025 해외 한식 소비자 조사</span> <span class="m">(연합뉴스, 2025-11-23)</span><a href="https://www.yna.co.kr/view/AKR20251122048400030">https://www.yna.co.kr/view/AKR20251122048400030</a></li>
+        <li><span class="t">Mujigae 매장 목록</span> <span class="m">(mujigae.com)</span><a href="https://www.mujigae.com/outlet">https://www.mujigae.com/outlet</a></li>
+        <li><span class="t">Mujigae 할랄 인증</span> <span class="m">(mujigae.com)</span><a href="https://www.mujigae.com/">https://www.mujigae.com/</a></li>
+        <li><span class="t">Mujigae 반둥 가격</span> <span class="m">(wisatarakyat.com)</span><a href="https://wisatarakyat.com/daftar-menu-dan-harga-mujigae/">https://wisatarakyat.com/daftar-menu-dan-harga-mujigae/</a></li>
+        <li><span class="t">Kyochon Indonesia 매장</span> <span class="m">(kyochon-indonesia.com)</span><a href="https://kyochon-indonesia.com/locations">https://kyochon-indonesia.com/locations</a></li>
+        <li><span class="t">Chir Chir 매장</span> <span class="m">(Karsona)</span><a href="https://www.karsona.com/outlet/Chir%20Chir%20Mall%20Kelapa%20Gading%203,%20Kelapa%20Gading/">https://www.karsona.com/outlet/Chir Chir Mall Kelapa Gading 3, Kelapa Gading/</a></li>
+        <li><span class="t">Jjuggumi Dosa Senopati</span> <span class="m">(Nibble Road, 2023-06-11)</span><a href="https://nibbleroad.com/2023/06/11/id-jjuggumi-dosa-%ec%ad%88%ea%be%b8%eb%af%b8%eb%8f%84%ec%82%ac-%ec%84%b8%eb%85%b8%ed%8c%8c%ed%8b%b0-senopati-jakarta/">https://nibbleroad.com/2023/06/11/id-jjuggumi-dosa-쭈꾸미도사-세노파티-senopati-jakarta/</a></li>
+        <li><span class="t">Ken Hot Bar 반둥 문어 요리</span> <span class="m">(ANTARA Jabar, 2018-12-25)</span><a href="https://jabar.antaranews.com/berita/78130/kuliner-korea-ken-hot-bar-sediakan-street-food-gurita">https://jabar.antaranews.com/berita/78130/kuliner-korea-ken-hot-bar-sediakan-street-food-gurita</a></li>
+        <li><span class="t">Korean House Bandung 메뉴·가격</span> <span class="m">(MenuKuliner)</span><a href="https://menukuliner.net/menu/99105/korean-house-restaurant-sukajadi">https://menukuliner.net/menu/99105/korean-house-restaurant-sukajadi</a></li>
+        <li><span class="t">REDDOG</span> <span class="m">(reddog.co.id)</span><a href="https://www.reddog.co.id/">https://www.reddog.co.id/</a></li>
+        <li><span class="t">PP 40/2026 할랄 의무 단계 조정</span> <span class="m">(BPJPH)</span><a href="https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya">https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya</a></li>
+        <li><span class="t">사케·미림이 할랄이 아닌 이유</span> <span class="m">(LPPOM MUI)</span><a href="https://halalmui.org/inilah-alasan-sake-dan-mirin-haram/">https://halalmui.org/inilah-alasan-sake-dan-mirin-haram/</a></li>
+        <li><span class="t">할랄 고추장 목록</span> <span class="m">(halalan.id)</span><a href="https://www.halalan.id/halal/merk-gochujang-halal/">https://www.halalan.id/halal/merk-gochujang-halal/</a></li>
+        <li><span class="t">PT PMA 식당 설립 요건</span> <span class="m">(Hukumonline, 2026-06-25)</span><a href="https://www.hukumonline.com/klinik/a/bisakah-pt-pma-mendirikan-usaha-restoran--lt6a3d0cc52dc29/">https://www.hukumonline.com/klinik/a/bisakah-pt-pma-mendirikan-usaha-restoran--lt6a3d0cc52dc29/</a></li>
+        <li><span class="t">가맹 등록 규정 Permendag 71/2019</span> <span class="m">(BPK)</span><a href="https://peraturan.bpk.go.id/Download/119568/Permendag%20No.%2071%20Tahun%202019.PDF">https://peraturan.bpk.go.id/Download/119568/Permendag No. 71 Tahun 2019.PDF</a></li>
+        <li><span class="t">인도네시아 베이비 문어 규격·FOB 가이드</span> <span class="m">(indonesia-seafood.com, 2025-12-22)</span><a href="https://www.indonesia-seafood.com/en/articles/indonesian-octopus-2025-specs-and-fob-prices-guide-uUFdEl">https://www.indonesia-seafood.com/en/articles/indonesian-octopus-2025-specs-and-fob-prices-guide-uUFdEl</a></li>
+        <li><span class="t">냉동 베이비 문어 호가</span> <span class="m">(Freshdi)</span><a href="https://freshdi.com/product/Frozen-Baby-Octopus-Whole-Cleand-Premium-Quality">https://freshdi.com/product/Frozen-Baby-Octopus-Whole-Cleand-Premium-Quality</a></li>
+        <li><span class="t">냉동 베이비 문어 호가</span> <span class="m">(ExportHub)</span><a href="https://www.exporthub.com/product/baby-octopus-frozen-3208251.html">https://www.exporthub.com/product/baby-octopus-frozen-3208251.html</a></li>
+        <li><span class="t">고춧가루 판매 (Java Super Food 할랄)</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/trusteemart/gochugaru-halal-mui-bubuk-cabe-cabai-red-pepper-powder-korea-kasar-halus-gochukaru-1-kg-1729594624694979342">https://www.tokopedia.com/trusteemart/gochugaru-halal-mui-bubuk-cabe-cabai-red-pepper-powder-korea-kasar-halus-gochukaru-1-kg-1729594624694979342</a></li>
+        <li><span class="t">고추장 가격 목록</span> <span class="m">(Tokopedia, 2026-12-04)</span><a href="https://www.tokopedia.com/find/gochujang">https://www.tokopedia.com/find/gochujang</a></li>
+        <li><span class="t">Sempio 고추장 할랄 번호 등 할랄 고추장 목록</span> <span class="m">(halalan.id, 2026-09-14)</span><a href="https://www.halalan.id/halal/merk-gochujang-halal/">https://www.halalan.id/halal/merk-gochujang-halal/</a></li>
+        <li><span class="t">Sempio 간장 Jin S (비할랄 표기)</span> <span class="m">(H Mart Indonesia)</span><a href="https://hmart.co.id/products/SEMPIO-Soy-Sauce-Jin-S---Kecap-Asin-Korea-1-7L-868055">https://hmart.co.id/products/SEMPIO-Soy-Sauce-Jin-S---Kecap-Asin-Korea-1-7L-868055</a></li>
+        <li><span class="t">Sempio 할랄 제품군</span> <span class="m">(globalsempio.com)</span><a href="https://globalsempio.com/collections/halal">https://globalsempio.com/collections/halal</a></li>
+        <li><span class="t">할랄 참기름 15개 브랜드</span> <span class="m">(halalan.id, 2026-09-23)</span><a href="https://www.halalan.id/halal/minyak-wijen-halal/">https://www.halalan.id/halal/minyak-wijen-halal/</a></li>
+        <li><span class="t">ABC 참기름 1L 가격</span> <span class="m">(Koperasi Agro Pangan Semar)</span><a href="https://koperasiagropangansemar.com/product/minyak-wijen-abc-1-liter-jerigen">https://koperasiagropangansemar.com/product/minyak-wijen-abc-1-liter-jerigen</a></li>
+        <li><span class="t">반둥군 식품 물가 (마늘·대파·배추·쌀)</span> <span class="m">(SIBAPOKTING Kab. Bandung, 2026-12-06)</span><a href="https://sibapokting.bandungkab.go.id/varians">https://sibapokting.bandungkab.go.id/varians</a></li>
+        <li><span class="t">깻잎 농가 판매가</span> <span class="m">(Radar Sukabumi, 2026-05-20)</span><a href="https://radarsukabumi.com/ekonomi/dari-desa-ke-dunia-perilla-sukaraja-jadi-primadona/">https://radarsukabumi.com/ekonomi/dari-desa-ke-dunia-perilla-sukaraja-jadi-primadona/</a></li>
+        <li><span class="t">수경재배 깻잎 Rp120,000/kg</span> <span class="m">(detikFinance, 2025-09-05)</span><a href="https://finance.detik.com/foto-bisnis/d-8096676/ladang-hidroponik-vertikal-di-jakarta-hasilkan-2-ton-sayur-tiap-bulan">https://finance.detik.com/foto-bisnis/d-8096676/ladang-hidroponik-vertikal-di-jakarta-hasilkan-2-ton-sayur-tiap-bulan</a></li>
+        <li><span class="t">깻잎 재배 현황</span> <span class="m">(Masoem University, 2026-08-09)</span><a href="https://masoemuniversity.ac.id/artikel/peluang-usaha-perilla-dari-kebun-hingga-dapur-restoran/">https://masoemuniversity.ac.id/artikel/peluang-usaha-perilla-dari-kebun-hingga-dapur-restoran/</a></li>
+        <li><span class="t">깻잎 판매 (반둥)</span> <span class="m">(Fam Organic)</span><a href="https://famorganic.com/id/produk/korean-perilla-knip/">https://famorganic.com/id/produk/korean-perilla-knip/</a></li>
+        <li><span class="t">한국 단립종 쌀 Taeyangssal</span> <span class="m">(AEON Raisa)</span><a href="https://raisa.aeonstore.id/shop/import-food/imported-food/taeyangssal-shortgrain-rice-2kg/">https://raisa.aeonstore.id/shop/import-food/imported-food/taeyangssal-shortgrain-rice-2kg/</a></li>
+        <li><span class="t">떡볶이 떡 가격</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/find/tteokbokki">https://www.tokopedia.com/find/tteokbokki</a></li>
+        <li><span class="t">당면 가격</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/find/mie-soun">https://www.tokopedia.com/find/mie-soun</a></li>
+        <li><span class="t">냉동 우동 Shimadaya</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/desupplies/shimadaya-udon-frozen-1kg-5pcs-taikoban-sanuki-mi-mie-basah-jepang">https://www.tokopedia.com/desupplies/shimadaya-udon-frozen-1kg-5pcs-taikoban-sanuki-mi-mie-basah-jepang</a></li>
+        <li><span class="t">KPBS 모짜렐라 (현지 생산)</span> <span class="m">(Sokoguru)</span><a href="https://sokoguru.id/pertanian/keju-mozzarella-kpbs-keju-mewah-buatan-lokal">https://sokoguru.id/pertanian/keju-mozzarella-kpbs-keju-mewah-buatan-lokal</a></li>
+        <li><span class="t">CJ Beksul 옥수수시럽</span> <span class="m">(H Mart Indonesia)</span><a href="https://hmart.co.id/products/CJ-BEKSUL-Corn-Syrup---Sirup-Jagung-Korea-1-2kg-663491">https://hmart.co.id/products/CJ-BEKSUL-Corn-Syrup---Sirup-Jagung-Korea-1-2kg-663491</a></li>
+        <li><span class="t">글루코스 시럽 Decotatoo</span> <span class="m">(Sygna Ingredients)</span><a href="https://store.sygnaingredients.com/produk/glucose-syrup-sirup-glukosa-decotatoo">https://store.sygnaingredients.com/produk/glucose-syrup-sirup-glukosa-decotatoo</a></li>
+        <li><span class="t">Kikkoman 할랄 미림 대체</span> <span class="m">(Detik Food)</span><a href="https://food.detik.com/info-kuliner/d-6513279/apa-ada-mirin-jepang-yang-halal-untuk-bumbu-masakan-ini-penjelasannya">https://food.detik.com/info-kuliner/d-6513279/apa-ada-mirin-jepang-yang-halal-untuk-bumbu-masakan-ini-penjelasannya</a></li>
+        <li><span class="t">MUI 할랄 김치 (Mu Gung Hwa 등)</span> <span class="m">(Halalstyle)</span><a href="https://www.halalstyle.com/trend/read/3-kimchi-bersertifikat-halal-mui">https://www.halalstyle.com/trend/read/3-kimchi-bersertifikat-halal-mui</a></li>
+        <li><span class="t">반둥 한국 슈퍼마켓</span> <span class="m">(IDN Times, 2023-12-04)</span><a href="https://www.idntimes.com/food/dining-guide/supermarket-korea-di-bandung-00-r95nh-764m89">https://www.idntimes.com/food/dining-guide/supermarket-korea-di-bandung-00-r95nh-764m89</a></li>
+        <li><span class="t">반둥 Mu Gung Hwa·Lotte Mart</span> <span class="m">(Orami, 2023-11-18)</span><a href="https://www.orami.co.id/magazine/supermarket-korea-di-bandung">https://www.orami.co.id/magazine/supermarket-korea-di-bandung</a></li>
+        <li><span class="t">자카르타 한국 슈퍼마켓</span> <span class="m">(Have Halal Will Travel, 2020-11-23)</span><a href="https://www.havehalalwilltravel.com/id/supermarket-korea-di-jakarta">https://www.havehalalwilltravel.com/id/supermarket-korea-di-jakarta</a></li>
+        <li><span class="t">냉동 베이비 문어 국내 판매가</span> <span class="m">(Seafood22)</span><a href="https://seafood22.com/seafood22/products/baby-octopus-500-gram-gurita-baby">https://seafood22.com/seafood22/products/baby-octopus-500-gram-gurita-baby</a></li>
+        <li><span class="t">냉동 베이비 문어 국내 판매가</span> <span class="m">(Indotrading, RUM Seafood)</span><a href="https://www.indotrading.com/wijayaseafood/baby-octopus-rum-p328312.aspx">https://www.indotrading.com/wijayaseafood/baby-octopus-rum-p328312.aspx</a></li>
+        <li><span class="t">인도네시아 문어 어업 현황</span> <span class="m">(Blue Ventures, 2021)</span><a href="https://blueventures.org/wp-content/uploads/2021/03/Small-scale_octopus_fisheries_Indonesia_-_online_version.pdf">https://blueventures.org/wp-content/uploads/2021/03/Small-scale_octopus_fisheries_Indonesia_-_online_version.pdf</a></li>
+        <li><span class="t">Webfoot octopus 인도네시아 어업</span> <span class="m">(FishSource)</span><a href="https://www.fishsource.org/fishery_page/8491">https://www.fishsource.org/fishery_page/8491</a></li>
+        <li><span class="t">BPOM 가공식품 등록 요건</span> <span class="m">(Siripo BPOM)</span><a href="https://rumahsiripo.pom.go.id/informasi/persyaratan_registrasi">https://rumahsiripo.pom.go.id/informasi/persyaratan_registrasi</a></li>
+        <li><span class="t">BPOM 규정 23/2023 가공식품 등록</span> <span class="m">(JDIH BPOM)</span><a href="https://jdih.pom.go.id/download/rule/1518/23/2023/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%2023%20Tahun%202023%20tentang%20Registrasi%20Pangan%20Olahan">https://jdih.pom.go.id/download/rule/1518/23/2023/Peraturan Badan Pengawas Obat dan Makanan Nomor 23 Tahun 2023 tentang Registrasi Pangan Olahan</a></li>
+        <li><span class="t">BPOM 규정 28/2023 SKI Post Border</span> <span class="m">(BPK)</span><a href="https://peraturan.bpk.go.id/Download/344142/peraturan-bpom-no-28-tahun-2023.pdf">https://peraturan.bpk.go.id/Download/344142/peraturan-bpom-no-28-tahun-2023.pdf</a></li>
+        <li><span class="t">환율 (KRW 기준)</span> <span class="m">(open.er-api.com, 2026-12-06)</span><a href="https://open.er-api.com/v6/latest/KRW">https://open.er-api.com/v6/latest/KRW</a></li>
+      </ol>
+    </section>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>온나무 기획실 · 쭈꾸미 브랜드 인도네시아 진출 시장조사 · 2026.12.06</span>
+    <a class="top" href="#top">맨 위로</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var KRW = 13.956;
+  var chk = document.getElementById('chk');
+  var cov = document.getElementById('cov');
+  var days = document.getElementById('days');
+  var outIdr = document.getElementById('outIdr');
+  var outKrw = document.getElementById('outKrw');
+  var outFood = document.getElementById('outFood');
+  function num(el, fallback){
+    var n = Number(String(el.value).replace(/,/g, ''));
+    return n > 0 ? n : fallback;
+  }
+  function fmtIdr(n){ return 'Rp' + Math.round(n).toLocaleString('en-US'); }
+  function fmtKrw(n){ return '약 ' + Math.round(n / 10000).toLocaleString('ko-KR') + '만원'; }
+  function update(){
+    var c = num(chk, 60000);
+    var v = num(cov, 60);
+    var d = num(days, 30);
+    var monthly = c * v * d;
+    outIdr.textContent = fmtIdr(monthly);
+    outKrw.textContent = fmtKrw(monthly / KRW);
+    outFood.textContent = fmtIdr(monthly * 0.35);
+  }
+  function pretty(el){
+    var n = Number(String(el.value).replace(/,/g, ''));
+    if(n > 0) el.value = n.toLocaleString('en-US');
+  }
+  [chk, cov, days].forEach(function(el){
+    el.addEventListener('input', update);
+    el.addEventListener('blur', function(){ pretty(el); });
+    pretty(el);
+  });
+  update();
+
+  var toc = document.getElementById('toc');
+  var btn = document.getElementById('tocBtn');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var open = toc.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  var links = toc ? toc.querySelectorAll('a[href^="#"]') : [];
+  var map = [];
+  links.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) map.push({el: el, a: a});
+  });
+  function setActive(){
+    var y = window.scrollY + 80;
+    var cur = map[0];
+    map.forEach(function(item){
+      if(item.el.offsetTop <= y) cur = item;
+    });
+    links.forEach(function(a){ a.classList.remove('is-active'); });
+    if(cur) cur.a.classList.add('is-active');
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+})();
+</script>
+</body>
+</html>
