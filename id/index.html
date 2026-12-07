@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riset Pasar Ekspansi Merek Jjukkumi ke Indonesia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A2F4A;
+  --navy-deep:#101E30;
+  --navy-mid:#2A4664;
+  --coral:#C44B3C;
+  --coral-deep:#9B342A;
+  --coral-soft:#F6E7E4;
+  --cream:#F5F0E9;
+  --paper:#FFFcf8;
+  --ink:#2C2B28;
+  --muted:#5E5C58;
+  --faint:#8A8782;
+  --line:#E3DDD4;
+  --line-strong:#C9C2B6;
+  --local:#2C6B52;
+  --local-bg:#E6F3EC;
+  --import:#2A4F78;
+  --import-bg:#E7EEF6;
+  --check:#8C6210;
+  --check-bg:#F7F0DC;
+  --hard:#7A3B34;
+  --hard-bg:#F6E8E6;
+  --shadow:0 10px 30px rgba(16,30,48,.08);
+  --radius:12px;
+  --font:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;
+  --max:1120px;
+  --toc:230px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--cream);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:var(--navy-mid);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--coral)}
+h1,h2,h3,h4{font-weight:700;line-height:1.3;color:var(--navy);letter-spacing:-0.02em;margin:0}
+p{margin:0 0 1rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+/* ---- cover ---- */
+.hero{background:linear-gradient(165deg,var(--navy-deep) 0%,var(--navy) 58%,#243E5C 100%);color:#F8F4EF;padding:56px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(ellipse 80% 60% at 100% 0%,rgba(196,75,60,.28),transparent 55%),
+  repeating-linear-gradient(-18deg,transparent 0 18px,rgba(255,255,255,.025) 18px 19px);
+  pointer-events:none}
+.hero .wrap{position:relative}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.12em;text-transform:none;color:#D9D1C7;font-weight:500;margin-bottom:36px}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px}
+.hero-kicker:before{content:"";width:28px;height:2px;background:var(--coral);display:block}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1.2;margin:0 0 22px;max-width:16em}
+.hero-lead{font-size:17px;line-height:1.7;color:#E6DFD6;max-width:40em;margin:0 0 36px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:#D4CCC3;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}
+.hero-meta b{color:#fff;font-weight:600;margin-right:8px}
+.hero-bar{height:5px;background:linear-gradient(90deg,var(--coral) 0 28%,#E8A090 28% 42%,transparent 42%)}
+/* ---- findings ---- */
+.findings{margin-top:-40px;position:relative;z-index:2;padding-bottom:8px}
+.findings-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 20px 18px;min-height:148px}
+.card .label{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);margin-bottom:10px}
+.card .num{font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--navy);letter-spacing:-0.03em;line-height:1.2;margin:0 0 8px}
+.card .num em{font-style:normal;color:var(--coral)}
+.card .note{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;padding:4px 10px;border-radius:999px;vertical-align:middle}
+.badge-ok{background:var(--coral-soft);color:var(--coral-deep)}
+.badge-navy{background:#E8EEF4;color:var(--navy)}
+/* ---- layout with toc ---- */
+.layout{display:grid;grid-template-columns:var(--toc) minmax(0,1fr);gap:48px;align-items:start;padding:40px 0 80px}
+.toc{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;padding:4px 8px 8px 0}
+.toc h2{font-size:12px;letter-spacing:.14em;color:var(--faint);font-weight:700;margin:0 0 12px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc > ol > li{margin:0 0 2px}
+.toc a{display:block;text-decoration:none;color:var(--muted);font-size:13px;line-height:1.4;padding:6px 10px;border-left:2px solid transparent;border-radius:0 6px 6px 0}
+.toc a:hover{color:var(--navy);background:rgba(26,47,74,.04)}
+.toc a.is-active{color:var(--navy);font-weight:600;border-left-color:var(--coral);background:#fff}
+.toc .sub{padding-left:6px}
+.toc .sub a{font-size:12px;padding:3px 10px 3px 16px;color:var(--faint)}
+.toc-toggle{display:none}
+.content{min-width:0}
+/* ---- typography in content ---- */
+.sec{margin:0 0 56px;scroll-margin-top:24px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 8px}
+.sec-num{font-size:13px;font-weight:700;color:var(--coral);letter-spacing:.08em;flex:none}
+.sec h2{font-size:clamp(22px,2.2vw,28px)}
+.sec-rule{width:48px;height:3px;background:var(--coral);margin:0 0 20px;border:0}
+.sec h3{font-size:18px;margin:28px 0 12px;scroll-margin-top:24px}
+.sec h3:before{content:"";display:inline-block;width:8px;height:8px;border-radius:1px;background:var(--coral);margin-right:10px;transform:translateY(-1px)}
+.lede{font-size:17px;color:var(--ink)}
+.small{font-size:13.5px;color:var(--muted)}
+ul.plain,ol.plain{margin:0 0 1.1rem;padding:0 0 0 1.15rem}
+ul.plain li,ol.plain li{margin:0 0 .4rem}
+ul.plain li::marker{color:var(--coral)}
+/* ---- callouts ---- */
+.callout{border-radius:10px;padding:16px 18px 14px 20px;margin:0 0 20px;border:1px solid var(--line);background:#fff;border-left:4px solid var(--navy)}
+.callout.risk{border-left-color:var(--coral);background:#FDF8F7}
+.callout.note{border-left-color:var(--check);background:#FCF9F1}
+.callout.verdict{border-left-color:var(--coral);background:#fff}
+.callout .k{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--navy);margin-bottom:6px}
+.callout.risk .k{color:var(--coral-deep)}
+.callout.note .k{color:var(--check)}
+.callout p:last-child{margin:0}
+/* ---- tags ---- */
+.tag{display:inline-block;font-size:11px;font-weight:700;line-height:1.3;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.tag-local{background:var(--local-bg);color:var(--local)}
+.tag-import{background:var(--import-bg);color:var(--import)}
+.tag-check{background:var(--check-bg);color:var(--check)}
+.tag-hard{background:var(--hard-bg);color:var(--hard)}
+.tag-na{background:#EEECE8;color:#666}
+/* ---- tables ---- */
+.table-wrap{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45;min-width:520px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-weight:600;font-size:12.5px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+tr:nth-child(even) td{background:#FBF8F4}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+caption{caption-side:bottom;text-align:left;font-size:12.5px;color:var(--muted);padding:8px 4px 0;background:transparent}
+/* ---- props ---- */
+.props{display:grid;grid-template-columns:160px 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 16px;background:#fff}
+.props div{padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.props div:nth-last-child(-n+2){border-bottom:0}
+.props .k{background:#F3EFE8;font-weight:600;color:var(--navy)}
+/* ---- pros cons ---- */
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 20px}
+.pc article{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pc h4{font-size:13px;letter-spacing:.06em;padding:10px 14px;color:#fff}
+.pc .pro h4{background:#2C6B52}
+.pc .con h4{background:#8B3E38}
+.pc ul{margin:0;padding:10px 14px 12px 28px;font-size:14px}
+.pc li{margin:0 0 6px}
+/* ---- charts ---- */
+.chart{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 16px;margin:0 0 20px}
+.chart h4{font-size:15px;margin:0 0 4px}
+.chart .caption{font-size:12.5px;color:var(--muted);margin:0 0 16px}
+.bar-row{display:grid;grid-template-columns:minmax(120px,28%) 1fr auto;gap:10px 12px;align-items:center;margin:0 0 9px;font-size:13px}
+.bar-row .nm{color:var(--navy);font-weight:500}
+.bar-track{height:10px;background:#EEE9E1;border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;background:var(--navy-mid)}
+.bar-fill.accent{background:var(--coral)}
+.bar-row .vl{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px;white-space:nowrap}
+/* ---- timeline ---- */
+.timeline{margin:8px 0 24px;padding:0;list-style:none;border-left:2px solid var(--line);margin-left:14px}
+.timeline li{position:relative;padding:0 0 24px 28px}
+.timeline li:last-child{padding-bottom:0}
+.timeline .dot{position:absolute;left:-9px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--coral);box-sizing:border-box}
+.timeline .dot span{position:absolute;inset:3px;border-radius:50%;background:var(--coral)}
+.timeline h4{font-size:15px;margin:0 0 4px}
+.timeline p{margin:0;font-size:14px;color:var(--muted)}
+/* ---- calculator ---- */
+.calc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 16px;box-shadow:0 4px 16px rgba(16,30,48,.04)}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 18px}
+.calc label{display:block;font-size:12px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.calc input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line-strong);border-radius:8px;background:#FFFcf8;color:var(--ink)}
+.calc input:focus{outline:2px solid var(--coral);outline-offset:1px;border-color:transparent}
+.calc-out{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.calc-out div{background:var(--cream);border-radius:10px;padding:12px 14px}
+.calc-out .k{font-size:12px;color:var(--muted);font-weight:600}
+.calc-out .v{font-size:18px;font-weight:700;color:var(--navy);letter-spacing:-0.02em}
+.calc-static{display:none}
+/* ---- sources ---- */
+.sources{list-style:none;margin:0;padding:0;counter-reset:src}
+.sources li{counter-increment:src;padding:8px 0 8px 2.2em;position:relative;border-bottom:1px solid var(--line);font-size:13.5px}
+.sources li:before{content:counter(src) ".";position:absolute;left:0;color:var(--coral);font-weight:700;font-size:13px}
+.sources .t{font-weight:600;color:var(--navy)}
+.sources .m{color:var(--muted);font-size:12.5px}
+.sources a{display:block;word-break:break-all;font-size:12.5px;color:var(--navy-mid);margin-top:2px}
+/* ---- footer ---- */
+.site-foot{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--muted)}
+.site-foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* mobile nav */
+.mob-bar{display:none}
+@media screen and (max-width:900px){
+  .findings-grid{grid-template-columns:1fr 1fr}
+  .layout{grid-template-columns:1fr;gap:0;padding-top:16px}
+  .toc{display:none;position:static;max-height:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:24px}
+  .toc.is-open{display:block}
+  .mob-bar{display:flex;position:sticky;top:0;z-index:20;background:rgba(245,240,233,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px;justify-content:space-between;align-items:center}
+  .mob-bar button{font:inherit;font-size:13px;font-weight:600;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:6px 12px}
+  .mob-bar .ttl{font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pc,.calc-grid,.calc-out,.props{grid-template-columns:1fr}
+  .props .k{border-bottom:0}
+  .hero{padding:40px 0 64px}
+  .wrap{padding:0 18px}
+  .bar-row{grid-template-columns:1fr;gap:3px}
+  .sec,.sec h3,.sec-head{scroll-margin-top:64px}
+  table{min-width:0 !important;width:100%;font-size:12.5px}
+  th,td{padding:8px 8px;white-space:normal;overflow-wrap:anywhere}
+  td.num,th.num{white-space:nowrap}
+  .tag{white-space:normal}
+}
+
+@media screen and (max-width:560px){
+  .findings-grid{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+}
+/* ---- print ---- */
+@media print{
+  @page{size:A4;margin:12mm 12mm 14mm}
+  html,body{background:#fff;font-size:11pt;color:#111}
+  .mob-bar,.toc,.hero-bar,.site-foot a.top,.calc-controls,.no-print{display:none !important}
+  .calc-static{display:block !important}
+  .hero{background:var(--navy)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:22px 0 26px;margin:0 0 16px}
+  .hero:before{display:none}
+  .findings{margin-top:0}
+  .findings-grid{break-inside:avoid;grid-template-columns:1fr 1fr}
+  .card,.callout,.chart,.calc,.pc article,.props{break-inside:avoid;box-shadow:none}
+  .table-wrap{break-inside:auto;box-shadow:none}
+  .layout{display:block;padding:0}
+  .content{width:100%}
+  .print-toc{display:block !important;margin:16px 0 0;break-after:page}
+  .print-toc h2{font-size:16px;margin:0 0 8px}
+  .sec{break-inside:auto;margin:0 0 28px}
+  .sec-head,h3{break-after:avoid}
+  .props{grid-template-columns:140px 1fr !important}
+  .pc,.calc-grid,.calc-out{grid-template-columns:1fr 1fr !important}
+  .calc-out{grid-template-columns:1fr 1fr 1fr !important}
+  table{min-width:0 !important;font-size:10.5pt}
+  th,td{padding:7px 8px}
+  tr{break-inside:avoid}
+  thead{display:table-header-group}
+  .sec h3{margin:18px 0 8px}
+  a{color:inherit;text-decoration:none}
+  .sources a{text-decoration:underline;word-break:break-all}
+  .wrap{padding:0;max-width:none}
+  .tag,.badge{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  th{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+.print-toc{display:none}
+.print-toc ol{padding-left:1.2em}
+.print-toc a{text-decoration:none;color:var(--navy)}
+@media print{.hero h1{font-size:34px;margin-bottom:14px}.hero-lead{font-size:14px;margin-bottom:18px}.hero-top{margin-bottom:22px}.card{min-height:0}.card .num{font-size:20px}.print-toc{margin-top:10px}.print-toc ol{margin:0}.print-toc li{line-height:1.4}.sec-rule{break-after:avoid}.sec-head{break-after:avoid}.sec h3+.table-wrap,.sec-rule+.callout,.sec-rule+.table-wrap{break-before:avoid}}
+
+.lang{display:flex;justify-content:flex-end;gap:6px;font-size:13px;letter-spacing:.08em;font-weight:500;margin:-20px 0 22px;color:#D9D1C7}
+.lang a{color:#D9D1C7;text-decoration:none;padding:2px 4px}
+.lang a:hover{color:#fff;text-decoration:underline}
+.lang a[aria-current="page"]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.lang span{color:rgba(255,255,255,.35)}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <nav class="lang no-print" aria-label="Language"><a href="../" hreflang="ko" lang="ko" title="한국어">KO</a><span>|</span><a href="../en/" hreflang="en" lang="en" title="English">EN</a><span>|</span><a href="./" hreflang="id" lang="id" title="Bahasa Indonesia" aria-current="page">ID</a></nav>
+    <div class="hero-top">
+      <div class="hero-kicker">Laporan Riset Pasar</div>
+      <div>2026.12.06</div>
+    </div>
+    <h1>Riset Pasar Ekspansi<br/>Merek Jjukkumi ke Indonesia</h1>
+    <p class="hero-lead">Berangkat dari merek ‘Junara Kkumi (쭈나라꾸미)’ yang berbasis di Daegu dan Gyeongsan, laporan ini merangkum merek pesaing di Korea, kelayakan masuk ke Indonesia (Bandung), pengadaan bahan baku lokal, dan rencana merek baru. Hanya data publik per 6 Desember 2026 (2026.12.06) yang digunakan.</p>
+    <div class="hero-meta">
+      <span><b>Disusun oleh</b>Onnamu Planning Office (온나무 기획실)</span>
+      <span><b>Cakupan</b>Riset merek · Pasar makanan Korea · Halal dan regulasi badan usaha · Bahan baku · Rencana merek</span>
+      <span><b>Bentuk</b>Laporan riset pasar</span>
+    </div>
+  </div>
+</header>
+<div class="hero-bar"></div>
+
+<div class="wrap findings">
+  <div class="findings-grid">
+    <article class="card">
+      <div class="label">Penilaian umum</div>
+      <p class="num"><em>Layak dengan syarat</em></p>
+      <p class="note">Gerai percontohan layak dicoba, tetapi pengujian merek sendiri yang baru dan resep halal harus didahulukan sebelum mengambil waralaba.</p>
+    </article>
+    <article class="card">
+      <div class="label">Pendaftaran waralaba asing (STPW)</div>
+      <p class="num"><em>5 tahun</em> pengalaman</p>
+      <p class="note">Junara Kkumi baru memulai pada November 2025 (tahun ke-1), sehingga sulit memenuhi persyaratan ini.</p>
+    </article>
+    <article class="card">
+      <div class="label">Selisih harga (₩12,000 di Korea, dikonversi)</div>
+      <p class="num"><em>Rp167,000</em></p>
+      <p class="note">Menu makan di restoran Korea di Bandung berkisar Rp33,000–54,000. Harga harus diturunkan secara signifikan.</p>
+    </article>
+    <article class="card">
+      <div class="label">Sertifikasi halal (usaha menengah dan besar)</div>
+      <p class="num"><em>Wajib</em></p>
+      <p class="note">Wajib untuk makanan dan minuman sejak 18 Oktober 2024. Mirin (arak masak) dan soju tidak boleh digunakan.</p>
+    </article>
+  </div>
+</div>
+
+<nav class="mob-bar no-print" aria-label="Navigasi seluler">
+  <div class="ttl">Riset Ekspansi Jjukkumi ke Indonesia</div>
+  <button type="button" id="tocBtn" aria-expanded="false">Daftar Isi</button>
+</nav>
+
+<div class="wrap layout">
+  <nav class="toc" id="toc" aria-label="Daftar Isi">
+    <h2>Daftar Isi</h2>
+    <ol>
+      <li><a href="#summary">Ringkasan Kesimpulan</a></li>
+      <li><a href="#brand">1. Riset Junara Kkumi</a>
+        <ol class="sub">
+          <li><a href="#fee">Biaya Waralaba</a></li>
+          <li><a href="#finance">Keuangan Franchisor</a></li>
+          <li><a href="#menu">Menu dan Harga</a></li>
+        </ol>
+      </li>
+      <li><a href="#domestic">2. Perbandingan Merek Domestik</a></li>
+      <li><a href="#indonesia">3. Kelayakan di Indonesia</a>
+        <ol class="sub">
+          <li><a href="#id-market">Pasar dan Persaingan</a></li>
+          <li><a href="#id-halal">Halal</a></li>
+          <li><a href="#id-supply">Pasokan Jjukkumi</a></li>
+          <li><a href="#id-legal">Badan Usaha dan Regulasi Waralaba</a></li>
+          <li><a href="#id-verdict">Penilaian Kelayakan</a></li>
+        </ol>
+      </li>
+      <li><a href="#sourcing">4. Pengadaan Bahan Baku Lokal</a>
+        <ol class="sub">
+          <li><a href="#src-table">Tabel Pengadaan per Item</a></li>
+          <li><a href="#src-price">Harga Acuan</a></li>
+          <li><a href="#src-octopus">Spesies Gurita dan Pemasok</a></li>
+          <li><a href="#src-where">Tempat Membeli</a></li>
+          <li><a href="#src-import">Dokumen Impor dan BPOM</a></li>
+          <li><a href="#src-verdict">Kesimpulan dan Rekomendasi</a></li>
+        </ol>
+      </li>
+      <li><a href="#plan">5. Rencana Merek Baru</a>
+        <ol class="sub">
+          <li><a href="#names">Kandidat Nama Merek</a></li>
+          <li><a href="#loc-menu">Menu Lokalisasi</a></li>
+          <li><a href="#sites">Gerai per Lokasi Kandidat</a></li>
+          <li><a href="#phases">Peluncuran Bertahap</a></li>
+          <li><a href="#calc">Asumsi Penjualan</a></li>
+          <li><a href="#next">Langkah Selanjutnya</a></li>
+        </ol>
+      </li>
+      <li><a href="#sources">Sumber</a></li>
+    </ol>
+  </nav>
+
+  <main class="content">
+    <div class="print-toc">
+      <h2>Daftar Isi</h2>
+      <ol>
+        <li><a href="#summary">Ringkasan Kesimpulan</a></li>
+        <li><a href="#brand">Riset Junara Kkumi</a></li>
+        <li><a href="#domestic">Perbandingan Merek Jjukkumi Domestik</a></li>
+        <li><a href="#indonesia">Pasar Makanan Korea di Indonesia dan Kelayakan Ekspansi</a></li>
+        <li><a href="#sourcing">Pengadaan Bahan Baku Lokal</a></li>
+        <li><a href="#plan">Rencana Merek Baru</a></li>
+        <li><a href="#sources">Sumber</a></li>
+      </ol>
+    </div>
+
+    <section class="sec" id="summary">
+      <div class="sec-head"><span class="sec-num">00</span><h2>Ringkasan Kesimpulan</h2></div>
+      <hr class="sec-rule">
+      <div class="callout verdict">
+        <span class="k">Penilaian: layak dengan syarat</span>
+        <p>Gerai percontohan di Bandung layak dicoba. Namun, daripada membawa Junara Kkumi apa adanya sebagai waralaba, lebih realistis membuat merek sendiri yang baru dengan merujuk pada resepnya, memvalidasi terlebih dahulu resep halal, harga lokal, dan pasokan jjukkumi (gurita kecil/baby octopus), baru kemudian berekspansi.</p>
+      </div>
+      <ul class="plain">
+        <li>Nama resmi merek ini adalah ‘Junara Kkumi (쭈나라꾸미)’, bukan ‘Junara Jjukkumi’. Franchisor-nya adalah Cheongyeom Co., Ltd. (㈜청염) di Dong-gu, Daegu, yang mulai mewaralabakan usahanya pada November 2025. Menurut Komisi Perdagangan yang Adil Korea (KFTC), jumlah gerai waralabanya 1.</li>
+        <li>Pendaftaran waralaba asing di Indonesia (STPW) mensyaratkan franchisor memiliki pengalaman usaha 5 tahun. Junara Kkumi yang baru di tahun pertama sulit memenuhi syarat ini.</li>
+        <li>Jika harga di Korea dibawa apa adanya, jjukkumi tumis seharga ₩12,000 setara sekitar Rp167,000. Menu makan di restoran Korea di Bandung berkisar Rp33,000–54,000, sehingga harga harus diturunkan secara signifikan.</li>
+        <li>Gurita kecil (baby octopus) beku asal Indonesia diedarkan untuk ekspor (harga tawar US$3.00–6.90 per kg, belum diverifikasi). Namun, perlu dipastikan apakah spesiesnya sama dengan jjukkumi Korea.</li>
+        <li>Dapur halal tidak boleh memakai bahan beralkohol seperti mirin (arak masak) dan soju. Saus gochujang (pasta cabai Korea) juga harus diganti dengan produk bersertifikat halal.</li>
+        <li>Sayuran, keju, minyak wijen, tteok (kue beras), udon, dan jjukkumi beku tersedia secara lokal. Gochujang, gochugaru (bubuk cabai), beras, sohun, dan sirop jagung dapat dibeli sebagai produk impor lewat distributor lokal atau produk olahan lokal. Daun perilla, tauge, dan doenjang (pasta kedelai) halal masih perlu dicek lebih lanjut volume atau sertifikasinya.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="brand">
+      <div class="sec-head"><span class="sec-num">01</span><h2>Riset Junara Kkumi</h2></div>
+      <hr class="sec-rule">
+      <div class="props">
+        <div class="k">Nama merek</div><div>Junara Kkumi (merek usaha terdaftar di KFTC)</div>
+        <div class="k">Franchisor</div><div>Cheongyeom Co., Ltd. (㈜청염), Direktur Utama Park Cheol-ju</div>
+        <div class="k">Alamat kantor pusat</div><div>Ruang 1208, 102-3 Dongbu-ro 30-gil, Dong-gu, Daegu (Sincheon-dong)</div>
+        <div class="k">Mulai mewaralabakan</div><div>8 November 2025 (dokumen pengungkapan informasi waralaba pertama kali didaftarkan 2025.11.06, terbaru 2026.04.16)</div>
+        <div class="k">Jumlah gerai</div><div>Waralaba 1, milik sendiri 0 (KFTC, akhir 2025) / beroperasi 2 gerai (1 di Gyeongbuk, 1 di Daegu, menurut data publik)</div>
+        <div class="k">Gerai yang diketahui</div><div>4 Samseonghyeon-ro 35-gil, Gyeongsan-si, Gyeongbuk (Sajeong-dong), buka setiap hari 11:00–21:00</div>
+        <div class="k">Masa kontrak</div><div>Awal 2 tahun, perpanjangan 1 tahun</div>
+        <div class="k">Gerai di luar negeri</div><div>Tidak ditemukan dalam riset ini</div>
+      </div>
+      <p class="small">Riwayat: Menurut catatan KFTC, perwakilan awalnya adalah Kwon Yul-sik dan Jeon Jeong-suk, dan alamat kantor pusatnya sama dengan alamat gerai Gyeongsan saat ini. Tampaknya (perkiraan) usaha ini bermula dari gerai Gyeongsan, lalu memulai waralaba pada November 2025 sebagai badan usaha di Daegu.</p>
+
+      <h3 id="fee">Biaya waralaba (dokumen pengungkapan informasi waralaba 2026.04.16)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th class="num">Jumlah</th></tr></thead>
+          <tbody>
+            <tr><td>Biaya waralaba</td><td class="num">₩22 juta</td></tr>
+            <tr><td>Biaya pelatihan</td><td class="num">₩11 juta</td></tr>
+            <tr><td>Deposit</td><td class="num">₩5 juta</td></tr>
+            <tr><td>Lain-lain (termasuk interior 33 m² sebesar ₩19,8 juta)</td><td class="num">₩47,3 juta</td></tr>
+            <tr><td><strong>Total beban terwaralaba</strong></td><td class="num"><strong>₩85,3 juta</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Sewa tempat dan uang kunci (key money) tidak termasuk. Situs ringkasan lain mencatat totalnya ₩85,5 juta (Pchanet, 프차넷) atau ₩81 juta–₩90 juta (Opendesk, 오픈데스크), sehingga dokumen aslinya perlu diperiksa sebelum menandatangani kontrak.</p>
+
+      <h3 id="finance">Keuangan franchisor (2025)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th class="num">Jumlah</th></tr></thead>
+          <tbody>
+            <tr><td>Pendapatan</td><td class="num">₩0</td></tr>
+            <tr><td>Laba operasional</td><td class="num">-₩6,51 juta</td></tr>
+            <tr><td>Aset</td><td class="num">₩53,65 juta</td></tr>
+            <tr><td>Liabilitas</td><td class="num">₩40,16 juta</td></tr>
+            <tr><td>Ekuitas</td><td class="num">₩13,5 juta (rasio utang 298%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="menu">Menu dan harga (gerai Gyeongsan)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Menu</th><th>Isi</th><th class="num">Harga</th></tr></thead>
+          <tbody>
+            <tr><td>Junara Set A</td><td>Jjukkumi pedas (bul-jjukkumi), pizza Junara, muk-sabal (sup dingin jeli biji ek), salad, nasi (untuk 2 orang atau lebih)</td><td class="num">₩13,900</td></tr>
+            <tr><td>Junara Set B</td><td>Jjukkumi pedas, fondue keju, muk-sabal (sup dingin jeli biji ek), salad, nasi (untuk 2 orang atau lebih)</td><td class="num">₩13,900</td></tr>
+            <tr><td>Junara Set C</td><td>Set A ditambah udang goreng (untuk 2 orang atau lebih)</td><td class="num">₩15,900</td></tr>
+            <tr><td>Jjukkumi tumis</td><td>Satuan</td><td class="num">₩12,000</td></tr>
+            <tr><td>Jjukkumi bungkus / tambahan</td><td>Tanpa nasi</td><td class="num">₩11,000</td></tr>
+            <tr><td>Pizza Junara (3 orang)</td><td>Pendamping</td><td class="num">₩6,000</td></tr>
+            <tr><td>Fondue keju + kentang goreng</td><td>Pendamping</td><td class="num">₩6,000</td></tr>
+            <tr><td>Katsu daging babi buatan sendiri (donkatsu)</td><td>Untuk anak-anak</td><td class="num">₩7,000</td></tr>
+            <tr><td>8 pangsit / telur kukus</td><td>Pendamping</td><td class="num">₩4,000 / ₩3,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Konsepnya adalah makan keluarga hemat yang mengemas ‘jjukkumi pedas membara + pizza, fondue keju, dan sup dingin muk-sabal penetral pedas’ dalam set seharga belasan ribu won. Nasi dicampur tauge, lobak berbumbu, dan jjukkumi, lalu dibungkus daun perilla. Tersedia parkir gratis dan kursi bayi. Peringkat Diningcode adalah 4,3 (7 pengulas).</p>
+      <div class="pc">
+        <article class="pro"><h4>Kekuatan</h4>
+          <ul>
+            <li>Set seharga belasan ribu won membuat beban harga rendah</li>
+            <li>Pizza, fondue keju, dan katsu juga menarik anak-anak dan tamu yang tidak bisa makan pedas</li>
+            <li>Menu yang sederhana kemungkinan memudahkan pelatihan dapur</li>
+            <li>Kantor pusat berada di Daegu sehingga mudah ditemui langsung</li>
+          </ul>
+        </article>
+        <article class="con"><h4>Kelemahan</h4>
+          <ul>
+            <li>Waralaba baru tahun pertama dengan hanya 1–2 gerai, sehingga data operasional yang teruji sedikit</li>
+            <li>Pendapatan kantor pusat ₩0, rugi operasional, 0 karyawan (2025)</li>
+            <li>Rata-rata pendapatan per gerai waralaba tidak dipublikasikan</li>
+            <li>Ulasan menyebut tidak ada pilihan tingkat kepedasan (hanya satu rasa)</li>
+            <li>Belum ada pengalaman di luar negeri</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="domestic">
+      <div class="sec-head"><span class="sec-num">02</span><h2>Perbandingan Merek Jjukkumi Domestik</h2></div>
+      <hr class="sec-rule">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Merek</th><th class="num">Gerai waralaba</th><th class="num">Rata-rata pendapatan tahunan</th><th class="num">Beban terwaralaba</th><th>Harga andalan</th></tr></thead>
+          <tbody>
+            <tr><td>Koperasi Jjukkumi (쭈꾸미협동조합)</td><td class="num">91</td><td class="num">Tidak dipublikasikan</td><td class="num">₩13 juta</td><td>Belum terkonfirmasi</td></tr>
+            <tr><td>Jindotgabi Bulljjukkumi (진돗가비불쭈꾸미)</td><td class="num">38</td><td class="num">₩1,115,640,000</td><td class="num">₩164 juta</td><td>Tumis pelat besi bul-jju (ukuran sedang) ₩42,000</td></tr>
+            <tr><td>Jjukkumi Dosa (쭈꾸미도사)</td><td class="num">32</td><td class="num">₩374,5 juta</td><td class="num">₩65,5 juta</td><td>₩15,000–16,000 per porsi</td></tr>
+            <tr><td>Junara Kkumi (쭈나라꾸미)</td><td class="num">1</td><td class="num">Tidak dipublikasikan</td><td class="num">₩85,3 juta</td><td>Tumis ₩12,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Jumlah gerai berdasarkan dokumen pengungkapan KFTC akhir 2025. Jindotgabi Bulljjukkumi adalah restoran duduk berharga tinggi yang menumis di atas pelat besi, dan Jjukkumi Dosa menyusut dari 41 gerai pada 2023 menjadi 32 pada 2025 (tingkat pemutusan kontrak 13,5–15,6%). Dokumen pengungkapan Obok Jjukkumi (오복쭈꾸미), Jjukkumi Blues (쭈꾸미블루스), dan Miss Jjukkumi (미쓰쭈꾸미) tidak ditemukan dalam riset ini.</p>
+      <div class="chart">
+        <h4>Rata-rata pendapatan tahunan per gerai waralaba (hanya merek yang mempublikasikan, 2025)</h4>
+        <p class="caption">Satuan: ₩100 juta (억원). Junara Kkumi tidak dicantumkan karena pendapatannya tidak dipublikasikan.</p>
+        <div class="bar-row"><span class="nm">Jindotgabi Bulljjukkumi</span><div class="bar-track"><div class="bar-fill accent" style="width:100%"></div></div><span class="vl">11.16</span></div>
+        <div class="bar-row"><span class="nm">Jjukkumi Dosa</span><div class="bar-track"><div class="bar-fill" style="width:33.6%"></div></div><span class="vl">3.75</span></div>
+      </div>
+      <div class="callout note">
+        <span class="k">Kondisi bahan baku dalam negeri</span>
+        <p>Tangkapan jjukkumi domestik turun 47,5% dari 3.327 ton pada 2020 menjadi 1.748 ton pada 2024, sedangkan impor 2024 sebesar 30.480 ton (naik 10,8% dari tahun sebelumnya). Sumber impor utamanya adalah Vietnam, Thailand, dan Tiongkok. Artinya, sebagian besar restoran jjukkumi di Korea pun bergantung pada bahan baku beku dari Asia Tenggara.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="indonesia">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Pasar Makanan Korea di Indonesia dan Kelayakan Ekspansi</h2></div>
+      <hr class="sec-rule">
+
+      <h3 id="id-market">Pasar dan persaingan</h3>
+      <p>Dalam survei konsumen makanan Korea di luar negeri tahun 2025 (22 negara, 11 ribu orang), Jakarta tercatat sebagai kota dengan kepuasan terhadap restoran Korea dan niat berkunjung kembali yang sama-sama di atas rata-rata. Dari seluruh responden, 71,7% pernah mengunjungi restoran Korea lokal dalam setahun terakhir, dan 65,1% menjawab mulai tertarik pada makanan Korea setelah menonton konten Hallyu (Gelombang Korea).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Merek</th><th>Kondisi lokal</th><th>Catatan</th></tr></thead>
+          <tbody>
+            <tr><td>Mujigae</td><td>3 gerai, 61 gerai pesan antar</td><td>Memiliki gerai di Cihampelas Walk, Bandung, dan gerai pesan antar di Cimahi. Restoran Korea pertama yang mendapat sertifikasi halal MUI, pada 2017</td></tr>
+            <tr><td>Kyochon</td><td>6 di Jakarta</td><td>Ayam</td></tr>
+            <tr><td>Chir Chir</td><td>4 atau lebih</td><td>Ayam, Jakarta</td></tr>
+            <tr><td>REDDOG</td><td>Rantai (termasuk Braga Citywalk di Bandung)</td><td>Jajanan kaki lima hot dog dan tteokbokki</td></tr>
+            <tr><td>Jjuggumi Dosa</td><td>1 di Senopati, Jakarta</td><td>Restoran spesialis jjukkumi. Hubungan dengan Jjukkumi Dosa di Korea belum terkonfirmasi</td></tr>
+            <tr><td>Ken Hot Bar</td><td>Buah Batu, Bandung (artikel 2018)</td><td>Baby octopus pedas, sate gurita</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Jakarta sudah memiliki restoran spesialis jjukkumi, tetapi dalam riset ini kami tidak menemukan restoran di Bandung atau Cimahi yang menjadikan jjukkumi menu utama selain tipe lapak kaki lima (Ken Hot Bar).</p>
+      <div class="chart">
+        <h4>Harga makanan Korea di Bandung dan konversi menu Korea</h4>
+        <p class="caption">Dasar konversi: ₩1 = Rp13.956 (open.er-api.com, 6 Desember 2026). Batang diskalakan ke batas atas tiap rentang.</p>
+        <div class="bar-row"><span class="nm">Tteokbokki Mujigae</span><div class="bar-track"><div class="bar-fill" style="width:18.5%"></div></div><span class="vl">Rp35,910</span></div>
+        <div class="bar-row"><span class="nm">Bibimbap Mujigae</span><div class="bar-track"><div class="bar-fill" style="width:26.0%"></div></div><span class="vl">Rp33,637~50,381</span></div>
+        <div class="bar-row"><span class="nm">Korean House</span><div class="bar-track"><div class="bar-fill" style="width:27.8%"></div></div><span class="vl">Rp42,000~54,000</span></div>
+        <div class="bar-row"><span class="nm">Konversi tumis Junara</span><div class="bar-track"><div class="bar-fill accent" style="width:86.1%"></div></div><span class="vl">Rp167,000</span></div>
+        <div class="bar-row"><span class="nm">Konversi set Junara</span><div class="bar-track"><div class="bar-fill accent" style="width:100%"></div></div><span class="vl">Rp194,000</span></div>
+      </div>
+
+      <h3 id="id-halal">Halal</h3>
+      <ul class="plain">
+        <li>Sertifikasi halal wajib bagi makanan dan minuman usaha menengah dan besar sejak 18 Oktober 2024 (PP 40/2026 juga tidak mengubah jadwal ini).</li>
+        <li>Makanan dan minuman usaha kecil (UMK) ditangguhkan hingga 17 Oktober 2028, dan kewajiban bagi produk makanan dan minuman impor dimulai pada 18 Oktober 2028.</li>
+        <li>LPPOM MUI menyatakan bahwa mirin, sake, angciu (arak masak Tiongkok), bir, anggur, dan sejenisnya dianggap ‘khamr’ (memabukkan), sehingga walau hanya sedikit tidak dapat memperoleh sertifikasi halal. Arak masak dan soju harus dihilangkan dari bumbu jjukkumi.</li>
+        <li>Gochujang halal tersedia secara lokal (misalnya gochujang Bibigo HL, diperkenalkan dengan nomor sertifikat 00060136631221; label halal pada setiap kemasan perlu dicek).</li>
+        <li>Menu daging babi (samgyeopsal, jju-sam [jjukkumi dengan samgyeopsal], dan sebagainya) dihilangkan. Sebagai catatan, Korean House di lokasi kandidat 1 memiliki menu babi sehingga bukan restoran halal.</li>
+      </ul>
+
+      <h3 id="id-supply">Pasokan jjukkumi</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keterangan</th></tr></thead>
+          <tbody>
+            <tr><td>Nama lokal</td><td>Gurita bayi / baby octopus (beku IQF, utuh sudah dibersihkan)</td></tr>
+            <tr><td>Spesifikasi</td><td>10–20, 20–40, dan 40–60 ekor per kg (20–40 sekitar 25–50 g per ekor)</td></tr>
+            <tr><td>Harga tawar ekspor</td><td>US$3.00–6.90 per kg FOB (berdasarkan postingan penjualan, belum diverifikasi)</td></tr>
+            <tr><td>Pelabuhan pemberangkatan</td><td>Surabaya, Jakarta, Bali Benoa</td></tr>
+            <tr><td>Kode HS</td><td>0307.52 (gurita beku)</td></tr>
+            <tr><td>Waktu persiapan pesanan</td><td>Standar 2–4 minggu</td></tr>
+            <tr><td>Musim pasokan</td><td>Relatif stabil dari kuartal II hingga awal kuartal IV; ukuran besar lebih dulu kekurangan saat musim hujan</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Pada 2018, Ken Hot Bar di Bandung memakai 300–500 kg per bulan, sebagian impor dan sebagian diperoleh dari Magelang, Surabaya, dan Bekasi. Pengadaan lokal memungkinkan, tetapi apakah spesiesnya sama dengan jjukkumi Korea (주꾸미) dan apakah teksturnya cocok harus dipastikan dengan sampel (belum diverifikasi).</p>
+
+      <h3 id="id-legal">Badan Usaha dan Regulasi Waralaba</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keterangan</th></tr></thead>
+          <tbody>
+            <tr><td>Kode bidang usaha</td><td>KBLI 56101 (restoran)</td></tr>
+            <tr><td>Kepemilikan asing</td><td>Kepemilikan asing 100% diperbolehkan (bukan bidang usaha yang dibatasi)</td></tr>
+            <tr><td>Investasi minimum badan usaha asing (PT PMA)</td><td>Lebih dari Rp10 miliar, di luar tanah dan bangunan, per 1 kota/kabupaten (sekitar ₩720 juta)</td></tr>
+            <tr><td>Modal disetor minimum</td><td>Rp2,5 miliar per badan usaha (sekitar ₩180 juta)</td></tr>
+            <tr><td>Perizinan wajib</td><td>NIB, sertifikat standar usaha, sertifikat higiene (SLHS), RPTKA jika mempekerjakan tenaga kerja asing</td></tr>
+            <tr><td>Pendaftaran waralaba (STPW)</td><td>Mendaftar melalui OSS. Franchisor memerlukan pengalaman usaha 5 tahun atau lebih dan bukti profitabilitas</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Bagi badan usaha asing yang membuka satu restoran, ambang investasi (sekitar ₩720 juta) menjadi beban. Melalui badan usaha mitra lokal juga merupakan pilihan, tetapi struktur saham dan kontraknya memerlukan nasihat hukum lokal. Apakah Onnamu memiliki badan usaha lokal tidak diperiksa dalam laporan ini.</p>
+
+      <h3 id="id-verdict">Penilaian kelayakan</h3>
+      <div class="pc">
+        <article class="pro"><h4>Peluang</h4>
+          <ul>
+            <li>Kepuasan terhadap restoran Korea dan niat berkunjung kembali di Jakarta di atas rata-rata</li>
+            <li>Masyarakat Indonesia terbiasa dengan makanan pedas dan banyak mengonsumsi hidangan laut (persepsi umum, angka belum terkonfirmasi)</li>
+            <li>Hampir tidak ada restoran spesialis jjukkumi di Bandung dan Cimahi</li>
+            <li>Bahan baku dapat dibeli secara lokal sehingga biaya mungkin lebih rendah daripada di Korea</li>
+            <li>Cargo Cafe sudah diamankan sehingga biaya operasi percontohan kecil</li>
+          </ul>
+        </article>
+        <article class="con"><h4>Risiko</h4>
+          <ul>
+            <li>Desain ulang resep halal, serta biaya dan waktu sertifikasi</li>
+            <li>Harga harus diturunkan menjadi sekitar sepertiga harga di Korea</li>
+            <li>Ambang investasi badan usaha asing dan syarat pengalaman 5 tahun untuk pendaftaran waralaba</li>
+            <li>Spesies, ukuran, dan kualitas jjukkumi lokal belum pasti</li>
+            <li>Jaringan pesan antar rantai makanan Korea yang sudah ada seperti Mujigae sangat rapat</li>
+          </ul>
+        </article>
+      </div>
+      <div class="callout verdict">
+        <span class="k">Kesimpulan</span>
+        <p>Satu gerai percontohan (Cargo Cafe) layak dijalankan. Kami menyarankan memandang Junara Kkumi sebagai sasaran ‘kerja sama resep dan teknologi’ ketimbang ‘pengambilan waralaba’, dan memutuskan ekspansi setelah percontohan 3 bulan dengan merek baru.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="sourcing">
+      <div class="sec-head"><span class="sec-num">04</span><h2>Pengadaan Bahan Baku Lokal</h2></div>
+      <hr class="sec-rule">
+      <div class="callout verdict">
+        <span class="k">Kesimpulan: Sebagian besar tersedia, tetapi kualitas jjukkumi dan status halal saus menjadi kuncinya</span>
+        <p>Sayuran, keju, minyak wijen, tteok (kue beras), udon, dan jjukkumi beku tersedia secara lokal. Produk yang beredar di pasar lokal ada untuk gochujang, gochugaru, beras, sohun, dan sirop jagung. Daun perilla, tauge, doenjang, dan kecap asin gaya Korea masih perlu dicek lebih lanjut volume atau status halalnya. Percontohan tampaknya bisa dijalankan tanpa mengimpor langsung dari Korea (penilaian).</p>
+      </div>
+      <p class="small">Harga adalah harga yang tercantum pada penjualan daring yang dicek pada 4–6 Desember 2026 dan harga rata-rata pasar Kabupaten Bandung. Harga bervariasi menurut penjual dan waktu, dan harga pembelian dalam jumlah besar perlu penawaran tersendiri.</p>
+
+      <h3 id="src-table">Tabel pengadaan per item</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Pengadaan</th><th>Catatan halal dan merek</th></tr></thead>
+          <tbody>
+            <tr><td>Jjukkumi (baby octopus)</td><td><span class="tag tag-local">Produksi lokal</span> <span class="tag tag-check">Perlu cek spesies</span></td><td>Beredar dalam bentuk utuh beku; belum terkonfirmasi apakah spesiesnya sama dengan jjukkumi Korea</td></tr>
+            <tr><td>Gochugaru (bubuk cabai)</td><td><span class="tag tag-import">Olahan lokal, tersedia</span></td><td>Produk Java Super Food mencantumkan label halal MUI (keterangan penjual). Asal bahan baku belum terkonfirmasi</td></tr>
+            <tr><td>Gochujang</td><td><span class="tag tag-import">Impor atau kemasan lokal, tersedia</span></td><td>Sempio (BPJPH ID00410001337310223), Chung Jung One, RED1, Gungjung, dan Java Super Food mencantumkan label halal</td></tr>
+            <tr><td>Doenjang</td><td><span class="tag tag-hard">Sulit didapat</span></td><td>Mokgo Food diberitakan berstatus halal MUI (2021). Doenjang Sempio ada dalam koleksi halal, tetapi katalognya mencantumkan minuman sulingan sehingga perlu pengecekan BPJPH</td></tr>
+            <tr><td>Kecap asin</td><td><span class="tag tag-check">Gaya Korea banyak yang non-halal</span></td><td>Sempio Jin S mengandung alkohol (berlabel non-halal), dan kecap untuk masakan Chung Jung One juga non-halal. Pertimbangkan mengganti dengan kecap asin lokal</td></tr>
+            <tr><td>Minyak wijen</td><td><span class="tag tag-local">Produksi lokal</span></td><td>15 merek, termasuk ABC (BPJPH ID00410000054900720) dan Minyak Wijen 58, terdaftar di BPJPH. Bukti halal untuk Ottogi tidak ditemukan</td></tr>
+            <tr><td>Wijen utuh</td><td><span class="tag tag-na">Belum diriset</span></td><td>Harga dan sertifikasi tidak dicek</td></tr>
+            <tr><td>Bawang putih, jahe, daun bawang</td><td><span class="tag tag-local">Produksi lokal</span></td><td>Bawang putih (bawang putih); daun bawang mirip bawang daun Korea. Harga jahe belum terkonfirmasi</td></tr>
+            <tr><td>Sawi putih, kubis</td><td><span class="tag tag-local">Produksi lokal</span></td><td>Sawi putih (sawi putih), kubis (kol)</td></tr>
+            <tr><td>Daun perilla</td><td><span class="tag tag-check">Budidaya skala kecil · volume terbatas</span></td><td>Dijelaskan ada impor dalam jumlah kecil dan budidaya baru mulai. Dijual oleh Fam Organic di Bandung dan petani di Sukabumi</td></tr>
+            <tr><td>Tauge</td><td><span class="tag tag-check">Belum terkonfirmasi</span></td><td>Tauge lokal umumnya tauge kacang hijau, yang bisa berbeda dari tauge kedelai Korea (pengetahuan umum, belum diverifikasi)</td></tr>
+            <tr><td>Beras (butir pendek Korea)</td><td><span class="tag tag-import">Impor, tersedia</span></td><td>Ada postingan yang menjual Taeyangssal sebagai halal dan untuk kimbap. Beras lokal bercita rasa netral ada secara terpisah</td></tr>
+            <tr><td>Kue beras tteokbokki</td><td><span class="tag tag-local">Produksi lokal</span></td><td>VerinaStore berlabel 100% halal; Mujigae Tteok 1 kg berlabel halal</td></tr>
+            <tr><td>Udon</td><td><span class="tag tag-local">Produksi lokal</span></td><td>Udon beku Shimadaya halal; udon Sanuki Namchow halal</td></tr>
+            <tr><td>Sohun Korea (dangmyeon)</td><td><span class="tag tag-import">Impor, tersedia</span></td><td>Produk Korean Vermicelli berlabel halal; sohun Haepyo</td></tr>
+            <tr><td>Keju (mozzarella)</td><td><span class="tag tag-local">Produksi lokal</span></td><td>Mozzarella KPBS Pangalengan berlabel halal dan BPOM. Banyak produk impor kemasan ulang juga berlabel halal</td></tr>
+            <tr><td>Mayones</td><td><span class="tag tag-na">Belum diriset</span></td><td>Harga dan sertifikasi tidak dicek</td></tr>
+            <tr><td>Sirop jagung, sirop oligosakarida</td><td><span class="tag tag-import">Sirop impor atau lokal, tersedia</span></td><td>Sirop jagung CJ Beksul; sirop glukosa lokal (Decotatoo berlabel halal dan BPOM). Sirop oligosakarida itu sendiri belum terkonfirmasi</td></tr>
+            <tr><td>Pengganti arak masak</td><td><span class="tag tag-import">Impor, tersedia</span></td><td>Saus masak manis gaya Jepang Kikkoman berstatus halal MUI (00060078940916); bumbu bebas alkohol Yokoi juga ada</td></tr>
+            <tr><td>Kimchi dan lauk pendamping</td><td><span class="tag tag-local">Produksi lokal, tersedia</span></td><td>Kimchi Mu Gung Hwa, Ommason, dan Mujigae berlabel halal MUI (nomor MUI lama sehingga perlu dicek ulang di BPJPH)</td></tr>
+            <tr><td>Barang sekali pakai dan kemasan</td><td><span class="tag tag-na">Belum diriset</span></td><td>Tidak dibahas dalam riset ini</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Nomor halal MUI lama mungkin telah diganti dengan nomor BPJPH setelah Oktober 2019, sehingga harus dicek di ‘pencarian produk halal’ BPJPH sebelum pembelian sebenarnya.</p>
+
+      <h3 id="src-price">Harga acuan</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item / spesifikasi</th><th class="num">Harga (Rp)</th><th>Sumber</th></tr></thead>
+          <tbody>
+            <tr><td>Baby octopus beku 1 kg</td><td class="num">60,000~85,000</td><td>Seafood22, Kampung Udang, RUM Seafood</td></tr>
+            <tr><td>Gochugaru 1 kg</td><td class="num">113,500~136,670</td><td>Penjual Tokopedia</td></tr>
+            <tr><td>Gochujang 1 kg (RED1 / Java Super Food / Gungjung / Sempio)</td><td class="num">53,000 / 71,500 / 76,800 / 110,000</td><td>Tokopedia</td></tr>
+            <tr><td>Gochujang 500 g (Chung Jung One)</td><td class="num">64,800</td><td>Tokopedia</td></tr>
+            <tr><td>Minyak wijen ABC 1 L</td><td class="num">209,900~210,000</td><td>Koperasi Agro Pangan Semar, Monotaro</td></tr>
+            <tr><td>Bawang putih 1 kg</td><td class="num">32,000</td><td>Informasi harga Kabupaten Bandung (2026-12-06)</td></tr>
+            <tr><td>Daun bawang 1 kg</td><td class="num">20,571</td><td>Informasi harga Kabupaten Bandung (2026-12-06)</td></tr>
+            <tr><td>Sawi putih 1 kg / kubis 1 kg</td><td class="num">9,143 / 11,143</td><td>Informasi harga Kabupaten Bandung (2026-12-06)</td></tr>
+            <tr><td>Daun perilla, penjualan dari petani 1 kg / hidroponik 1 kg</td><td class="num">40,000 / 120,000</td><td>Radar Sukabumi, detikFinance</td></tr>
+            <tr><td>Daun perilla, 10–15 lembar</td><td class="num">8,500</td><td>Fam Organic (Bandung)</td></tr>
+            <tr><td>Beras butir pendek Korea 1 kg (Taeyangssal)</td><td class="num">40,500~54,850</td><td>AEON Raisa, Tokopedia</td></tr>
+            <tr><td>Beras lokal bercita rasa netral 1 kg</td><td class="num">14,286</td><td>Informasi harga Kabupaten Bandung (2026-12-06)</td></tr>
+            <tr><td>Kue beras tteokbokki 1 kg (lokal / Hansang buatan Korea)</td><td class="num">37,000~53,000 / 97,900~100,900</td><td>Tokopedia, H Mart Indonesia</td></tr>
+            <tr><td>Udon beku 1 kg (Shimadaya)</td><td class="num">55,500</td><td>Tokopedia</td></tr>
+            <tr><td>Sohun 1 kg (berlabel halal / Haepyo)</td><td class="num">75,900~82,800 / 169,000</td><td>Tokopedia</td></tr>
+            <tr><td>Mozzarella 1 kg (KPBS lokal / impor kemasan ulang)</td><td class="num">97,500 / 120,000~182,000</td><td>Sokoguru, Tokopedia</td></tr>
+            <tr><td>Sirop jagung CJ Beksul 700 g / 1,2 kg</td><td class="num">34,312 / 82,900</td><td>Titan Baking, H Mart Indonesia</td></tr>
+            <tr><td>Sirop glukosa 1 kg (Brix 85 / Decotatoo)</td><td class="num">20,000 / 93,400</td><td>Deli Sentosa Prima, Sygna Ingredients</td></tr>
+            <tr><td>Kecap asin Sempio Jin S 1,7 L (non-halal)</td><td class="num">124,900</td><td>H Mart Indonesia</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Beras butir pendek Korea sekitar 2,8–3,8 kali lipat beras lokal bercita rasa netral, dan gochujang berbeda hingga sekitar 2 kali lipat tergantung merek (dihitung dari tabel di atas). Sebaiknya memilih dengan membandingkan rasa dan label halal sekaligus.</p>
+
+      <h3 id="src-octopus">Spesies Gurita dan Pemasok</h3>
+      <ul class="plain">
+        <li>Gurita yang paling banyak diekspor dari Indonesia adalah Octopus cyanea (gurita biru besar), yang terutama ditangkap nelayan kecil. ‘Baby octopus’ merujuk pada jenis Amphioctopus (A. aegina, A. fangsiao, A. membranaceus, dll.).</li>
+        <li>FishSource memiliki halaman perikanan ‘Webfoot octopus – Indonesian waters’. Seberapa banyak spesies yang sama dengan jjukkumi Korea ditangkap di dalam negeri tidak dapat dipastikan karena tidak ada catatan tangkapan per spesies (belum diverifikasi).</li>
+        <li>Seperti pada tabel di atas, produk beku yang beredar di dalam negeri berharga Rp60,000–85,000 per kg, dan harga tawar balok 10 kg di Jakarta adalah Rp27,500 (spesifikasi tidak jelas). Spesifikasi dan satuannya berbeda sehingga sulit dibandingkan langsung.</li>
+        <li>IQF beku lebih umum daripada yang segar. Pesanan dalam jumlah besar memakan waktu standar 2–4 minggu (lihat ‘Pasokan jjukkumi’ di atas).</li>
+        <li>Mendatangkannya dari Korea kurang realistis. Korea pun mengimpor jjukkumi dari Vietnam, Thailand, dan Tiongkok, dengan impor 30.480 ton pada 2024. Sebagai gantinya, produk asal Vietnam atau Thailand dapat dimasukkan ke Indonesia, tetapi aturan impor hasil laut Indonesia (karantina dan izin) belum diperiksa kali ini.</li>
+        <li>Sebelum percontohan, ambil sampel dari 2–3 pemasok lokal dan bandingkan tekstur, ukuran, dan susut setelah dicairkan (purge).</li>
+      </ul>
+
+      <h3 id="src-where">Tempat Membeli</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kota</th><th>Toko</th><th>Catatan</th></tr></thead>
+          <tbody>
+            <tr><td>Bandung</td><td>Mu Gung Hwa Korean Supermarket</td><td>Jl. Lemahnendeut No.8A, Sukajadi. Saus, makanan beku, kimchi; minuman beralkohol dijual di lantai 2</td></tr>
+            <tr><td>Bandung</td><td>Lotte Mart</td><td>Festival City Link, Jl. Peta No.241 (ada juga cabang BEC). Status halal tiap produk perlu dicek</td></tr>
+            <tr><td>Bandung</td><td>Setiabudi Supermarket</td><td>Jl. Dr. Setiabudi No.42-43. Menjual makanan impor</td></tr>
+            <tr><td>Bandung</td><td>Papaya Fresh Gallery</td><td>Jl. Sukaasih No.1. Menjual saus dan camilan Korea</td></tr>
+            <tr><td>Jakarta</td><td>K-Mart</td><td>Wijaya Grand Centre, Dharmawangsa. Produk babi diberi label terpisah</td></tr>
+            <tr><td>Jakarta</td><td>Mu Gung Hwa</td><td>Senayan, cabang Dharmawangsa</td></tr>
+            <tr><td>Jakarta</td><td>New Seoul</td><td>Jl. Wijaya I No.53</td></tr>
+            <tr><td>Daring</td><td>Tokopedia, H Mart Indonesia</td><td>Selain Tangerang, Java Super Food juga mencantumkan penjual yang mengirim dari Cimahi</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Informasi toko berdasarkan artikel 2020–2023, sehingga status buka dan alamatnya harus dicek sebelum berkunjung. Untuk pembelian grosir restoran (B2B), grosir di Tokopedia dan Shopee, distributor, serta syarat transaksi langsung belum diselidiki secara terpisah (belum diriset).</p>
+
+      <h3 id="src-import">Dokumen Impor dan BPOM</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Keterangan</th></tr></thead>
+          <tbody>
+            <tr><td>Registrasi pangan olahan impor</td><td>Nomor BPOM ‘ML’. Pemohonnya adalah importir, dan diperlukan izin impor, surat penunjukan (LoA) dari produsen Korea (dinotariskan, disahkan kamar dagang, kedutaan, dsb.), serta sertifikasi SMKPO</td></tr>
+            <tr><td>Dokumen produsen</td><td>GMP, HACCP, ISO 22000, atau sertifikat inspeksi pemerintah</td></tr>
+            <tr><td>Persetujuan pemasukan</td><td>Pangan olahan memerlukan SKI Post Border. Hanya berlaku untuk satu kali pemasukan dan harus diperoleh dalam 7 hari setelah persetujuan pengeluaran</td></tr>
+            <tr><td>Registrasi produksi lokal</td><td>Nomor BPOM ‘MD’. Diperlukan NPWP, NIB, dan sertifikasi CPPOB</td></tr>
+            <tr><td>Halal</td><td>Wajib untuk makanan dan minuman impor mulai 18 Oktober 2028. Sebelum itu pun, tempat penjualan mudah meminta label halal</td></tr>
+            <tr><td>Cakupan</td><td>Aturan registrasi ini untuk pangan olahan kemasan eceran. Penerapannya pada bahan baku berkapasitas besar untuk penggunaan di dalam restoran tidak dapat dipastikan</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Untuk mengimpor saus Korea secara langsung, Anda harus menempuh status importir dan prosedur dokumen. Pada tahap gerai percontohan, memakai produk yang beredar di pasar lokal yang sudah terdaftar dan berlabel halal membuat beban administrasi lebih kecil (penilaian).</p>
+
+      <h3 id="src-verdict">Kesimpulan dan Rekomendasi</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kategori</th><th>Item</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tag tag-local">Dibeli secara lokal</span></td><td>Bawang putih, jahe, daun bawang, sawi putih, kubis, keju, minyak wijen, kue beras tteokbokki, udon, jjukkumi beku</td></tr>
+            <tr><td><span class="tag tag-import">Beli produk impor atau olahan lokal</span></td><td>Gochujang, gochugaru, beras Korea, sohun, sirop jagung, saus pengganti arak masak, kimchi</td></tr>
+            <tr><td><span class="tag tag-check">Perlu pengecekan lebih lanjut</span></td><td>Daun perilla (volume), tauge, doenjang halal, kecap asin gaya Korea, mayones, wijen utuh, barang sekali pakai</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pc">
+        <article class="pro"><h4>Keunggulan</h4>
+          <ul>
+            <li>Saus utama, yaitu gochujang dan gochugaru, memiliki beberapa produk berlabel halal sehingga percontohan memungkinkan</li>
+            <li>Harga lokal sayuran, keju, minyak wijen, tteok, dan udon wajar</li>
+            <li>Ada beberapa toko bahan makanan Korea di Bandung sehingga sampel mudah didapat</li>
+          </ul>
+        </article>
+        <article class="con"><h4>Risiko</h4>
+          <ul>
+            <li>Ketidakpastian spesies dan ukuran jjukkumi adalah variabel terbesar</li>
+            <li>Produk impor seperti beras butir pendek Korea 2–4 kali lebih mahal daripada pengganti lokal</li>
+            <li>Volume dan kualitas daun perilla dan tauge bisa tidak merata (perkiraan)</li>
+            <li>Jika saus yang dipakai restoran mengandung alkohol, sertifikasi halal terhambat</li>
+          </ul>
+        </article>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item perbandingan</th><th>Produksi di Korea lalu ekspor</th><th>Produksi kontrak lokal</th></tr></thead>
+          <tbody>
+            <tr><td>Dokumen</td><td>Registrasi ML, LoA, SMKPO, sertifikat GMP, SKI untuk setiap pemasukan</td><td>Registrasi MD, CPPOB, kontrak dengan pabrik lokal</td></tr>
+            <tr><td>Halal</td><td>Kewajiban halal makanan dan minuman impor mulai Oktober 2028. Diperlukan jalur sertifikasi untuk pabrik Korea</td><td>Dapat memakai pabrik bersertifikat halal lokal</td></tr>
+            <tr><td>Reproduksi rasa</td><td>Paling dekat dengan resep kantor pusat</td><td>Perlu transfer resep dan pengendalian mutu</td></tr>
+            <tr><td>Percontohan volume kecil</td><td>Beban dokumen besar</td><td>Jumlah pesanan minimum perlu dicek</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Perbandingan di atas adalah penilaian berdasarkan persyaratan dokumen yang ditemukan dalam riset regulasi; penawaran biaya dan jumlah pesanan minimum belum diperoleh.</p>
+      <div class="callout verdict">
+        <span class="k">Rekomendasi</span>
+        <p>Pada tahap percontohan, sesuaikan ulang resep dengan gochujang dan gochugaru berlabel halal yang sudah beredar di pasar lokal, dan amankan sampel jjukkumi terlebih dahulu. Untuk tahap gerai resmi, pertimbangkan lebih dulu produksi kontrak saus dasar secara lokal serta pengurusan registrasi BPOM dan sertifikasi halal, dan bandingkan produksi di Korea untuk ekspor hanya setelah syarat kemitraan dan volume minimum dengan kantor pusat Junara Kkumi ditetapkan.</p>
+      </div>
+      <ol class="plain">
+        <li><strong>Amankan sampel jjukkumi</strong> — ambil sampel per ukuran dari 2–3 pemasok lokal dan cek tekstur serta susut setelah dicairkan</li>
+        <li><strong>Prototipe saus halal</strong> — bandingkan rasa gochujang seperti RED1, Sempio, Chung Jung One, dan Gungjung, lalu pastikan sertifikasinya lewat pencarian BPJPH</li>
+        <li><strong>Alternatif daun perilla dan tauge</strong> — cek volume dari petani di Bandung dan Sukabumi; jika tidak tersedia, sesuaikan menu menjadi bungkus selada atau kubis, atau tauge kacang hijau</li>
+        <li><strong>Penawaran harga B2B</strong> — minta penawaran berdasarkan pemakaian bulanan dari Mu Gung Hwa, Lotte Mart, dan grosir daring</li>
+        <li><strong>Cek aturan impor hasil laut</strong> — jika memakai produk asal Vietnam atau Thailand, pastikan izin impor dan prosedur karantina kepada importir atau konsultan lokal</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="plan">
+      <div class="sec-head"><span class="sec-num">05</span><h2>Rencana Merek Baru</h2></div>
+      <hr class="sec-rule">
+      <div class="props">
+        <div class="k">Positioning</div><div>‘Hidangan lengkap jjukkumi Korea pedas’ yang pertama terlintas di Bandung, bersertifikat halal</div>
+        <div class="k">Pelanggan inti</div><div>Usia 20–30-an yang menyukai K-drama dan K-pop, mahasiswa, keluarga yang makan di luar saat akhir pekan</div>
+        <div class="k">Pembeda</div><div>5 tingkat kepedasan, keju dan gorengan untuk menetralkan pedas, set untuk 2–4 orang yang disantap bersama</div>
+        <div class="k">Hubungan dengan Junara Kkumi</div><div>Sasaran perundingan kemitraan resep dan know-how operasional (lisensi); namanya dibuat baru</div>
+      </div>
+
+      <h3 id="names">Kandidat Nama Merek</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Nama</th><th>Arti</th><th>Hal yang perlu dicek</th></tr></thead>
+          <tbody>
+            <tr><td>JJUKKU</td><td>Jjukkumi dibuat singkat dan mudah disebut</td><td>Pencarian merek dagang di Indonesia (PDKI) dan Korea (KIPRIS)</td></tr>
+            <tr><td>Gurita Seoul</td><td>Kata lokal untuk ‘gurita’ + Seoul</td><td>Langsung dipahami warga lokal; pencarian merek dagang</td></tr>
+            <tr><td>Jju-Pedas</td><td>Jju + kata bahasa Indonesia untuk ‘pedas’</td><td>Uji pelafalan, pencarian merek dagang</td></tr>
+            <tr><td>Merah Jju</td><td>Jjukkumi merah</td><td>Pencarian merek dagang</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Belum ada nama yang dicek status pendaftaran mereknya.</p>
+
+      <h3 id="loc-menu">Menu Lokalisasi (Rancangan)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Menu</th><th>Isi</th><th class="num">Kisaran harga (perkiraan)</th></tr></thead>
+          <tbody>
+            <tr><td>Nasi mangkuk jjukkumi (deopbap)</td><td>Makan satu orang, untuk pesan antar, tingkat pedas 0–5</td><td class="num">Rp45,000~60,000</td></tr>
+            <tr><td>Hidangan lengkap jjukkumi tumis untuk 2 orang</td><td>Tumisan, nasi, serpihan rumput laut, tauge, telur kukus</td><td class="num">Rp150,000~190,000</td></tr>
+            <tr><td>Set jjukkumi + fondue keju untuk 3–4 orang</td><td>Tumisan, fondue keju, kentang goreng, nasi kepal</td><td class="num">Rp240,000~300,000</td></tr>
+            <tr><td>Jjukkumi + daging sapi has dalam (chadol)</td><td>Daging sapi halal sebagai pengganti jju-sam (babi)</td><td class="num">Rp190,000~230,000</td></tr>
+            <tr><td>Pendamping gorengan</td><td>Udang goreng, cumi goreng, ayam</td><td class="num">Rp25,000~45,000</td></tr>
+            <tr><td>Minuman</td><td>Es teh, sikhye (minuman beras manis), teh yuja</td><td class="num">Rp15,000~30,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Kisaran harga adalah perkiraan berdasarkan harga restoran Korea di Bandung (Rp33,000–54,000) dan akan disesuaikan selama masa percontohan. Bumbu dibuat ulang dengan gochujang halal, tanpa arak masak maupun soju.</p>
+
+      <h3 id="sites">Format Gerai per Lokasi Kandidat</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Lokasi kandidat</th><th>Letak</th><th>Format yang direkomendasikan</th></tr></thead>
+          <tbody>
+            <tr><td>Cargo Cafe (sudah diamankan)</td><td>Citeureup, Cimahi bagian utara</td><td>5–7 menu percontohan di dalam kafe + terdaftar di aplikasi pesan antar</td></tr>
+            <tr><td>Kandidat 1: sekitar Korean House</td><td>Sukajadi, Bandung bagian utara, tersedia parkir</td><td>Gerai resmi untuk keluarga dan rombongan (kandidat gerai kedua)</td></tr>
+            <tr><td>Kandidat 2: Braga Citywalk</td><td>Mal di Jl. Braga, pusat Kota Bandung</td><td>Gerai kecil yang berfokus pada nasi mangkuk dan set kecil</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Tautan Kandidat 1 mengarah ke restoran Korea yang sudah ada, Korean House (Jl. Sukajadi No.175), dan tautan Kandidat 2 mengarah ke gerai REDDOG di dalam Braga Citywalk. Apakah benar ada unit kosong dan bagaimana syarat sewanya harus dicek di lokasi. Di Cibabat, Cimahi, ada gerai pesan antar Mujigae sehingga persaingan pesan antar harus diperhitungkan.</p>
+
+      <h3 id="phases">Rencana Peluncuran Bertahap</h3>
+      <ol class="timeline">
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>Tahap 0 Validasi (1–2 bulan)</h4>
+          <p>Mengamankan sampel jjukkumi lokal, menguji bumbu halal, pencarian merek dagang, konsultasi hukum tentang badan usaha dan struktur saham, merundingkan syarat kemitraan dengan kantor pusat Junara Kkumi</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>Tahap 1 Percontohan (3 bulan)</h4>
+          <p>Beroperasi di Cargo Cafe dengan 5–7 menu, terdaftar di GoFood, GrabFood, dan ShopeeFood, mencatat rata-rata nilai transaksi per pelanggan, tingkat pemesanan ulang, dan preferensi kepedasan</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>Tahap 2 Gerai Resmi di Bandung</h4>
+          <p>Jika hasil percontohan baik, gerai mandiri di Sukajadi atau Braga, dengan sertifikasi halal rampung</p>
+        </li>
+        <li>
+          <div class="dot" aria-hidden="true"><span></span></div>
+          <h4>Tahap 3 Ekspansi</h4>
+          <p>Pertimbangkan masuk ke wilayah Jabodetabek. Waralaba (STPW) menjadi tugas jangka panjang karena syarat pengalaman 5 tahun</p>
+        </li>
+      </ol>
+
+      <h3 id="calc">Asumsi Penjualan</h3>
+      <p>Angka di bawah ini adalah nilai asumsi, bukan data aktual. Jika nilai diubah, penjualan bulanan dihitung ulang. Biaya sewa, tenaga kerja, dan investasi harus diisi setelah memperoleh penawaran di lokasi. Kurs yang dipakai adalah ₩1 = Rp13.956.</p>
+      <div class="calc">
+        <div class="calc-controls">
+          <div class="calc-grid">
+            <div>
+              <label for="chk">Rata-rata transaksi per pelanggan (Rp, asumsi)</label>
+              <input id="chk" type="text" inputmode="numeric" value="60,000" aria-label="Rata-rata transaksi per pelanggan dalam rupiah">
+            </div>
+            <div>
+              <label for="cov">Jumlah pelanggan per hari (asumsi)</label>
+              <input id="cov" type="text" inputmode="numeric" value="60" aria-label="Jumlah pelanggan per hari">
+            </div>
+            <div>
+              <label for="days">Hari operasional per bulan (asumsi)</label>
+              <input id="days" type="text" inputmode="numeric" value="30" aria-label="Hari operasional per bulan">
+            </div>
+          </div>
+          <div class="calc-out">
+            <div><div class="k">Penjualan bulanan (rupiah)</div><div class="v" id="outIdr">Rp108,000,000</div></div>
+            <div><div class="k">Penjualan bulanan (dikonversi ke won)</div><div class="v" id="outKrw">sekitar ₩7,740,000</div></div>
+            <div><div class="k">Dengan asumsi biaya bahan baku 35%</div><div class="v" id="outFood">Rp37,800,000</div></div>
+          </div>
+        </div>
+        <div class="calc-static">
+          <p class="small" style="margin:0 0 8px">Asumsi dasar untuk cetak (rata-rata transaksi Rp60,000, 60 pelanggan per hari, 30 hari)</p>
+          <div class="table-wrap" style="margin:0;border:0">
+            <table>
+              <thead><tr><th>Item</th><th class="num">Nilai</th><th>Keterangan</th></tr></thead>
+              <tbody>
+                <tr><td>Rata-rata transaksi per pelanggan</td><td class="num">Rp60,000</td><td>Asumsi</td></tr>
+                <tr><td>Jumlah pelanggan per hari</td><td class="num">60 pelanggan</td><td>Asumsi</td></tr>
+                <tr><td>Hari operasional per bulan</td><td class="num">30 hari</td><td>Asumsi</td></tr>
+                <tr><td>Penjualan bulanan (rupiah)</td><td class="num">Rp108,000,000</td><td>60,000 × 60 × 30</td></tr>
+                <tr><td>Penjualan bulanan (dikonversi ke won)</td><td class="num">sekitar ₩7,740,000</td><td>Berdasarkan ₩1 = Rp13.956, dibulatkan</td></tr>
+                <tr><td>Dengan asumsi biaya bahan baku 35%</td><td class="num">Rp37,800,000</td><td>Rasio asumsi</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <h3 id="next">Langkah Selanjutnya</h3>
+      <ol class="plain">
+        <li>Mendapatkan sampel jjukkumi (baby octopus) dan harga per kg secara lokal di Bandung</li>
+        <li>Memeriksa peralatan dapur Cargo Cafe dan syarat operasi percontohan</li>
+        <li>Memeriksa unit kosong dan syarat sewa di lokasi Kandidat 1 dan 2</li>
+        <li>Menanyakan kepada kantor pusat Junara Kkumi (Cheongyeom Co., Ltd.) apakah kemitraan resep dimungkinkan</li>
+        <li>Pencarian merek dagang untuk nama-nama merek (PDKI, KIPRIS)</li>
+        <li>Konsultasi hukum lokal: bentuk badan usaha, jalur sertifikasi halal, ambang investasi</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-head"><span class="sec-num">06</span><h2>Sumber</h2></div>
+      <hr class="sec-rule">
+      <p class="small">Alamat di bawah ini adalah sumber publik yang diperiksa saat laporan disusun (2026.12.06). Sebagian harga jual daring adalah harga yang tercantum pada hari itu.</p>
+      <ol class="sources">
+        <li><span class="t">Ringkasan dokumen pengungkapan Junara Kkumi</span> <span class="m">(Jumpo Guide, 점포가이드)</span><a href="https://jumpo.shop/%ec%ad%88%eb%82%98%eb%9d%bc%ea%be%b8%eb%af%b8-%ed%94%84%eb%9e%9c%ec%b0%a8%ec%9d%b4%ec%a6%88-%ec%a0%95%eb%b3%b4%ea%b3%b5%ea%b0%9c%ec%84%9c-%ec%9a%94%ec%95%bd/">https://jumpo.shop/쭈나라꾸미-프랜차이즈-정보공개서-요약/</a></li>
+        <li><span class="t">Kantor pusat dan riwayat Junara Kkumi</span> <span class="m">(Pchanet, 프차넷)</span><a href="https://pchanet.kr/brand/BRD_20251326">https://pchanet.kr/brand/BRD_20251326</a></li>
+        <li><span class="t">Jumlah gerai Junara Kkumi yang beroperasi</span> <span class="m">(Changup Banjang, 창업반장)</span><a href="https://changban.co.kr/brand/%EC%AD%88%EB%82%98%EB%9D%BC%EA%BE%B8%EB%AF%B8">https://changban.co.kr/brand/쭈나라꾸미</a></li>
+        <li><span class="t">Menu dan ulasan Junara Kkumi</span> <span class="m">(Diningcode, 다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=OOgAc0WRetXX">https://www.diningcode.com/profile.php?rid=OOgAc0WRetXX</a></li>
+        <li><span class="t">Ringkasan dokumen pengungkapan Jjukkumi Dosa</span> <span class="m">(Jumpo Guide, 점포가이드)</span><a href="https://jumpo.shop/%ec%ad%88%ea%be%b8%eb%af%b8%eb%8f%84%ec%82%ac-%ed%94%84%eb%9e%9c%ec%b0%a8%ec%9d%b4%ec%a6%88-%ec%a0%95%eb%b3%b4%ea%b3%b5%ea%b0%9c%ec%84%9c-%ec%9a%94%ec%95%bd/">https://jumpo.shop/쭈꾸미도사-프랜차이즈-정보공개서-요약/</a></li>
+        <li><span class="t">Perbandingan waralaba makanan Korea (Koperasi Jjukkumi, dll.)</span> <span class="m">(Changup Biyong, 창업비용)</span><a href="https://franchise.manuz.com/category/%ED%95%9C%EC%8B%9D">https://franchise.manuz.com/category/한식</a></li>
+        <li><span class="t">Peringkat pendapatan waralaba makanan Korea (Jindotgabi Bulljjukkumi)</span> <span class="m">(Jumpo Guide, 점포가이드)</span><a href="https://jumpo.shop/franchise-ranking/korean-food/">https://jumpo.shop/franchise-ranking/korean-food/</a></li>
+        <li><span class="t">Menu Jindotgabi Bulljjukkumi</span> <span class="m">(Diningcode, 다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=87kfOMto5EmA">https://www.diningcode.com/profile.php?rid=87kfOMto5EmA</a></li>
+        <li><span class="t">Harga Jjukkumi Dosa</span> <span class="m">(Diningcode, 다이닝코드)</span><a href="https://www.diningcode.com/profile.php?rid=V1705a1JUwdD">https://www.diningcode.com/profile.php?rid=V1705a1JUwdD</a></li>
+        <li><span class="t">Penurunan tangkapan jjukkumi dan kenaikan impor</span> <span class="m">(Segye Ilbo, 세계일보, 2025-05-08)</span><a href="https://www.segye.com/newsView/20250507516199">https://www.segye.com/newsView/20250507516199</a></li>
+        <li><span class="t">Survei Konsumen Makanan Korea di Luar Negeri 2025</span> <span class="m">(Yonhap News, 연합뉴스, 2025-11-23)</span><a href="https://www.yna.co.kr/view/AKR20251122048400030">https://www.yna.co.kr/view/AKR20251122048400030</a></li>
+        <li><span class="t">Daftar gerai Mujigae</span> <span class="m">(mujigae.com)</span><a href="https://www.mujigae.com/outlet">https://www.mujigae.com/outlet</a></li>
+        <li><span class="t">Sertifikasi halal Mujigae</span> <span class="m">(mujigae.com)</span><a href="https://www.mujigae.com/">https://www.mujigae.com/</a></li>
+        <li><span class="t">Harga Mujigae Bandung</span> <span class="m">(wisatarakyat.com)</span><a href="https://wisatarakyat.com/daftar-menu-dan-harga-mujigae/">https://wisatarakyat.com/daftar-menu-dan-harga-mujigae/</a></li>
+        <li><span class="t">Gerai Kyochon Indonesia</span> <span class="m">(kyochon-indonesia.com)</span><a href="https://kyochon-indonesia.com/locations">https://kyochon-indonesia.com/locations</a></li>
+        <li><span class="t">Gerai Chir Chir</span> <span class="m">(Karsona)</span><a href="https://www.karsona.com/outlet/Chir%20Chir%20Mall%20Kelapa%20Gading%203,%20Kelapa%20Gading/">https://www.karsona.com/outlet/Chir Chir Mall Kelapa Gading 3, Kelapa Gading/</a></li>
+        <li><span class="t">Jjuggumi Dosa Senopati</span> <span class="m">(Nibble Road, 2023-06-11)</span><a href="https://nibbleroad.com/2023/06/11/id-jjuggumi-dosa-%ec%ad%88%ea%be%b8%eb%af%b8%eb%8f%84%ec%82%ac-%ec%84%b8%eb%85%b8%ed%8c%8c%ed%8b%b0-senopati-jakarta/">https://nibbleroad.com/2023/06/11/id-jjuggumi-dosa-쭈꾸미도사-세노파티-senopati-jakarta/</a></li>
+        <li><span class="t">Hidangan gurita Ken Hot Bar Bandung</span> <span class="m">(ANTARA Jabar, 2018-12-25)</span><a href="https://jabar.antaranews.com/berita/78130/kuliner-korea-ken-hot-bar-sediakan-street-food-gurita">https://jabar.antaranews.com/berita/78130/kuliner-korea-ken-hot-bar-sediakan-street-food-gurita</a></li>
+        <li><span class="t">Menu dan harga Korean House Bandung</span> <span class="m">(MenuKuliner)</span><a href="https://menukuliner.net/menu/99105/korean-house-restaurant-sukajadi">https://menukuliner.net/menu/99105/korean-house-restaurant-sukajadi</a></li>
+        <li><span class="t">REDDOG</span> <span class="m">(reddog.co.id)</span><a href="https://www.reddog.co.id/">https://www.reddog.co.id/</a></li>
+        <li><span class="t">Penyesuaian tahapan kewajiban halal PP 40/2026</span> <span class="m">(BPJPH)</span><a href="https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya">https://bpjph.halal.go.id/read/penyesuaian-penahapan-kewajiban-sertifikasi-halal-diatur-dalam-pp-40-tahun-2026-begini-rinciannya</a></li>
+        <li><span class="t">Mengapa sake dan mirin tidak halal</span> <span class="m">(LPPOM MUI)</span><a href="https://halalmui.org/inilah-alasan-sake-dan-mirin-haram/">https://halalmui.org/inilah-alasan-sake-dan-mirin-haram/</a></li>
+        <li><span class="t">Daftar gochujang halal</span> <span class="m">(halalan.id)</span><a href="https://www.halalan.id/halal/merk-gochujang-halal/">https://www.halalan.id/halal/merk-gochujang-halal/</a></li>
+        <li><span class="t">Persyaratan pendirian restoran PT PMA</span> <span class="m">(Hukumonline, 2026-06-25)</span><a href="https://www.hukumonline.com/klinik/a/bisakah-pt-pma-mendirikan-usaha-restoran--lt6a3d0cc52dc29/">https://www.hukumonline.com/klinik/a/bisakah-pt-pma-mendirikan-usaha-restoran--lt6a3d0cc52dc29/</a></li>
+        <li><span class="t">Aturan pendaftaran waralaba Permendag 71/2019</span> <span class="m">(BPK)</span><a href="https://peraturan.bpk.go.id/Download/119568/Permendag%20No.%2071%20Tahun%202019.PDF">https://peraturan.bpk.go.id/Download/119568/Permendag No. 71 Tahun 2019.PDF</a></li>
+        <li><span class="t">Panduan spesifikasi dan FOB baby octopus Indonesia</span> <span class="m">(indonesia-seafood.com, 2025-12-22)</span><a href="https://www.indonesia-seafood.com/en/articles/indonesian-octopus-2025-specs-and-fob-prices-guide-uUFdEl">https://www.indonesia-seafood.com/en/articles/indonesian-octopus-2025-specs-and-fob-prices-guide-uUFdEl</a></li>
+        <li><span class="t">Harga tawar baby octopus beku</span> <span class="m">(Freshdi)</span><a href="https://freshdi.com/product/Frozen-Baby-Octopus-Whole-Cleand-Premium-Quality">https://freshdi.com/product/Frozen-Baby-Octopus-Whole-Cleand-Premium-Quality</a></li>
+        <li><span class="t">Harga tawar baby octopus beku</span> <span class="m">(ExportHub)</span><a href="https://www.exporthub.com/product/baby-octopus-frozen-3208251.html">https://www.exporthub.com/product/baby-octopus-frozen-3208251.html</a></li>
+        <li><span class="t">Penjualan gochugaru (Java Super Food halal)</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/trusteemart/gochugaru-halal-mui-bubuk-cabe-cabai-red-pepper-powder-korea-kasar-halus-gochukaru-1-kg-1729594624694979342">https://www.tokopedia.com/trusteemart/gochugaru-halal-mui-bubuk-cabe-cabai-red-pepper-powder-korea-kasar-halus-gochukaru-1-kg-1729594624694979342</a></li>
+        <li><span class="t">Daftar harga gochujang</span> <span class="m">(Tokopedia, 2026-12-04)</span><a href="https://www.tokopedia.com/find/gochujang">https://www.tokopedia.com/find/gochujang</a></li>
+        <li><span class="t">Daftar gochujang halal, termasuk nomor halal gochujang Sempio</span> <span class="m">(halalan.id, 2026-09-14)</span><a href="https://www.halalan.id/halal/merk-gochujang-halal/">https://www.halalan.id/halal/merk-gochujang-halal/</a></li>
+        <li><span class="t">Kecap Sempio Jin S (berlabel non-halal)</span> <span class="m">(H Mart Indonesia)</span><a href="https://hmart.co.id/products/SEMPIO-Soy-Sauce-Jin-S---Kecap-Asin-Korea-1-7L-868055">https://hmart.co.id/products/SEMPIO-Soy-Sauce-Jin-S---Kecap-Asin-Korea-1-7L-868055</a></li>
+        <li><span class="t">Lini produk halal Sempio</span> <span class="m">(globalsempio.com)</span><a href="https://globalsempio.com/collections/halal">https://globalsempio.com/collections/halal</a></li>
+        <li><span class="t">15 merek minyak wijen halal</span> <span class="m">(halalan.id, 2026-09-23)</span><a href="https://www.halalan.id/halal/minyak-wijen-halal/">https://www.halalan.id/halal/minyak-wijen-halal/</a></li>
+        <li><span class="t">Harga minyak wijen ABC 1 L</span> <span class="m">(Koperasi Agro Pangan Semar)</span><a href="https://koperasiagropangansemar.com/product/minyak-wijen-abc-1-liter-jerigen">https://koperasiagropangansemar.com/product/minyak-wijen-abc-1-liter-jerigen</a></li>
+        <li><span class="t">Harga pangan Kabupaten Bandung (bawang putih, daun bawang, sawi putih, beras)</span> <span class="m">(SIBAPOKTING Kab. Bandung, 2026-12-06)</span><a href="https://sibapokting.bandungkab.go.id/varians">https://sibapokting.bandungkab.go.id/varians</a></li>
+        <li><span class="t">Harga jual daun perilla dari petani</span> <span class="m">(Radar Sukabumi, 2026-05-20)</span><a href="https://radarsukabumi.com/ekonomi/dari-desa-ke-dunia-perilla-sukaraja-jadi-primadona/">https://radarsukabumi.com/ekonomi/dari-desa-ke-dunia-perilla-sukaraja-jadi-primadona/</a></li>
+        <li><span class="t">Daun perilla hidroponik Rp120,000/kg</span> <span class="m">(detikFinance, 2025-09-05)</span><a href="https://finance.detik.com/foto-bisnis/d-8096676/ladang-hidroponik-vertikal-di-jakarta-hasilkan-2-ton-sayur-tiap-bulan">https://finance.detik.com/foto-bisnis/d-8096676/ladang-hidroponik-vertikal-di-jakarta-hasilkan-2-ton-sayur-tiap-bulan</a></li>
+        <li><span class="t">Kondisi budidaya daun perilla</span> <span class="m">(Masoem University, 2026-08-09)</span><a href="https://masoemuniversity.ac.id/artikel/peluang-usaha-perilla-dari-kebun-hingga-dapur-restoran/">https://masoemuniversity.ac.id/artikel/peluang-usaha-perilla-dari-kebun-hingga-dapur-restoran/</a></li>
+        <li><span class="t">Penjualan daun perilla (Bandung)</span> <span class="m">(Fam Organic)</span><a href="https://famorganic.com/id/produk/korean-perilla-knip/">https://famorganic.com/id/produk/korean-perilla-knip/</a></li>
+        <li><span class="t">Beras butir pendek Korea Taeyangssal</span> <span class="m">(AEON Raisa)</span><a href="https://raisa.aeonstore.id/shop/import-food/imported-food/taeyangssal-shortgrain-rice-2kg/">https://raisa.aeonstore.id/shop/import-food/imported-food/taeyangssal-shortgrain-rice-2kg/</a></li>
+        <li><span class="t">Harga kue beras tteokbokki</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/find/tteokbokki">https://www.tokopedia.com/find/tteokbokki</a></li>
+        <li><span class="t">Harga sohun</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/find/mie-soun">https://www.tokopedia.com/find/mie-soun</a></li>
+        <li><span class="t">Udon beku Shimadaya</span> <span class="m">(Tokopedia)</span><a href="https://www.tokopedia.com/desupplies/shimadaya-udon-frozen-1kg-5pcs-taikoban-sanuki-mi-mie-basah-jepang">https://www.tokopedia.com/desupplies/shimadaya-udon-frozen-1kg-5pcs-taikoban-sanuki-mi-mie-basah-jepang</a></li>
+        <li><span class="t">Mozzarella KPBS (produksi lokal)</span> <span class="m">(Sokoguru)</span><a href="https://sokoguru.id/pertanian/keju-mozzarella-kpbs-keju-mewah-buatan-lokal">https://sokoguru.id/pertanian/keju-mozzarella-kpbs-keju-mewah-buatan-lokal</a></li>
+        <li><span class="t">Sirop jagung CJ Beksul</span> <span class="m">(H Mart Indonesia)</span><a href="https://hmart.co.id/products/CJ-BEKSUL-Corn-Syrup---Sirup-Jagung-Korea-1-2kg-663491">https://hmart.co.id/products/CJ-BEKSUL-Corn-Syrup---Sirup-Jagung-Korea-1-2kg-663491</a></li>
+        <li><span class="t">Sirop glukosa Decotatoo</span> <span class="m">(Sygna Ingredients)</span><a href="https://store.sygnaingredients.com/produk/glucose-syrup-sirup-glukosa-decotatoo">https://store.sygnaingredients.com/produk/glucose-syrup-sirup-glukosa-decotatoo</a></li>
+        <li><span class="t">Pengganti mirin halal Kikkoman</span> <span class="m">(Detik Food)</span><a href="https://food.detik.com/info-kuliner/d-6513279/apa-ada-mirin-jepang-yang-halal-untuk-bumbu-masakan-ini-penjelasannya">https://food.detik.com/info-kuliner/d-6513279/apa-ada-mirin-jepang-yang-halal-untuk-bumbu-masakan-ini-penjelasannya</a></li>
+        <li><span class="t">Kimchi halal MUI (Mu Gung Hwa, dll.)</span> <span class="m">(Halalstyle)</span><a href="https://www.halalstyle.com/trend/read/3-kimchi-bersertifikat-halal-mui">https://www.halalstyle.com/trend/read/3-kimchi-bersertifikat-halal-mui</a></li>
+        <li><span class="t">Supermarket Korea di Bandung</span> <span class="m">(IDN Times, 2023-12-04)</span><a href="https://www.idntimes.com/food/dining-guide/supermarket-korea-di-bandung-00-r95nh-764m89">https://www.idntimes.com/food/dining-guide/supermarket-korea-di-bandung-00-r95nh-764m89</a></li>
+        <li><span class="t">Mu Gung Hwa dan Lotte Mart di Bandung</span> <span class="m">(Orami, 2023-11-18)</span><a href="https://www.orami.co.id/magazine/supermarket-korea-di-bandung">https://www.orami.co.id/magazine/supermarket-korea-di-bandung</a></li>
+        <li><span class="t">Supermarket Korea di Jakarta</span> <span class="m">(Have Halal Will Travel, 2020-11-23)</span><a href="https://www.havehalalwilltravel.com/id/supermarket-korea-di-jakarta">https://www.havehalalwilltravel.com/id/supermarket-korea-di-jakarta</a></li>
+        <li><span class="t">Harga jual dalam negeri baby octopus beku</span> <span class="m">(Seafood22)</span><a href="https://seafood22.com/seafood22/products/baby-octopus-500-gram-gurita-baby">https://seafood22.com/seafood22/products/baby-octopus-500-gram-gurita-baby</a></li>
+        <li><span class="t">Harga jual dalam negeri baby octopus beku</span> <span class="m">(Indotrading, RUM Seafood)</span><a href="https://www.indotrading.com/wijayaseafood/baby-octopus-rum-p328312.aspx">https://www.indotrading.com/wijayaseafood/baby-octopus-rum-p328312.aspx</a></li>
+        <li><span class="t">Gambaran perikanan gurita Indonesia</span> <span class="m">(Blue Ventures, 2021)</span><a href="https://blueventures.org/wp-content/uploads/2021/03/Small-scale_octopus_fisheries_Indonesia_-_online_version.pdf">https://blueventures.org/wp-content/uploads/2021/03/Small-scale_octopus_fisheries_Indonesia_-_online_version.pdf</a></li>
+        <li><span class="t">Perikanan webfoot octopus Indonesia</span> <span class="m">(FishSource)</span><a href="https://www.fishsource.org/fishery_page/8491">https://www.fishsource.org/fishery_page/8491</a></li>
+        <li><span class="t">Persyaratan registrasi pangan olahan BPOM</span> <span class="m">(Siripo BPOM)</span><a href="https://rumahsiripo.pom.go.id/informasi/persyaratan_registrasi">https://rumahsiripo.pom.go.id/informasi/persyaratan_registrasi</a></li>
+        <li><span class="t">Peraturan BPOM 23/2023 registrasi pangan olahan</span> <span class="m">(JDIH BPOM)</span><a href="https://jdih.pom.go.id/download/rule/1518/23/2023/Peraturan%20Badan%20Pengawas%20Obat%20dan%20Makanan%20Nomor%2023%20Tahun%202023%20tentang%20Registrasi%20Pangan%20Olahan">https://jdih.pom.go.id/download/rule/1518/23/2023/Peraturan Badan Pengawas Obat dan Makanan Nomor 23 Tahun 2023 tentang Registrasi Pangan Olahan</a></li>
+        <li><span class="t">Peraturan BPOM 28/2023 SKI Post Border</span> <span class="m">(BPK)</span><a href="https://peraturan.bpk.go.id/Download/344142/peraturan-bpom-no-28-tahun-2023.pdf">https://peraturan.bpk.go.id/Download/344142/peraturan-bpom-no-28-tahun-2023.pdf</a></li>
+        <li><span class="t">Kurs (basis KRW)</span> <span class="m">(open.er-api.com, 2026-12-06)</span><a href="https://open.er-api.com/v6/latest/KRW">https://open.er-api.com/v6/latest/KRW</a></li>
+      </ol>
+    </section>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Onnamu Planning Office · Riset Pasar Ekspansi Merek Jjukkumi ke Indonesia · 2026.12.06</span>
+    <a class="top" href="#top">Kembali ke atas</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var KRW = 13.956;
+  var chk = document.getElementById('chk');
+  var cov = document.getElementById('cov');
+  var days = document.getElementById('days');
+  var outIdr = document.getElementById('outIdr');
+  var outKrw = document.getElementById('outKrw');
+  var outFood = document.getElementById('outFood');
+  function num(el, fallback){
+    var n = Number(String(el.value).replace(/,/g, ''));
+    return n > 0 ? n : fallback;
+  }
+  function fmtIdr(n){ return 'Rp' + Math.round(n).toLocaleString('en-US'); }
+  function fmtKrw(n){ return 'sekitar ₩' + (Math.round(n / 10000) * 10000).toLocaleString('en-US'); }
+  function update(){
+    var c = num(chk, 60000);
+    var v = num(cov, 60);
+    var d = num(days, 30);
+    var monthly = c * v * d;
+    outIdr.textContent = fmtIdr(monthly);
+    outKrw.textContent = fmtKrw(monthly / KRW);
+    outFood.textContent = fmtIdr(monthly * 0.35);
+  }
+  function pretty(el){
+    var n = Number(String(el.value).replace(/,/g, ''));
+    if(n > 0) el.value = n.toLocaleString('en-US');
+  }
+  [chk, cov, days].forEach(function(el){
+    el.addEventListener('input', update);
+    el.addEventListener('blur', function(){ pretty(el); });
+    pretty(el);
+  });
+  update();
+
+  var toc = document.getElementById('toc');
+  var btn = document.getElementById('tocBtn');
+  if(btn){
+    btn.addEventListener('click', function(){
+      var open = toc.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  var links = toc ? toc.querySelectorAll('a[href^="#"]') : [];
+  var map = [];
+  links.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) map.push({el: el, a: a});
+  });
+  function setActive(){
+    var y = window.scrollY + 80;
+    var cur = map[0];
+    map.forEach(function(item){
+      if(item.el.offsetTop <= y) cur = item;
+    });
+    links.forEach(function(a){ a.classList.remove('is-active'); });
+    if(cur) cur.a.classList.add('is-active');
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+})();
+</script>
+</body>
+</html>

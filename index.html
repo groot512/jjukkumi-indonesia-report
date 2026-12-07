@@ -235,11 +235,18 @@ caption{caption-side:bottom;text-align:left;font-size:12.5px;color:var(--muted);
 .print-toc{display:none}
 .print-toc ol{padding-left:1.2em}
 .print-toc a{text-decoration:none;color:var(--navy)}
+
+.lang{display:flex;justify-content:flex-end;gap:6px;font-size:13px;letter-spacing:.08em;font-weight:500;margin:-20px 0 22px;color:#D9D1C7}
+.lang a{color:#D9D1C7;text-decoration:none;padding:2px 4px}
+.lang a:hover{color:#fff;text-decoration:underline}
+.lang a[aria-current="page"]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.lang span{color:rgba(255,255,255,.35)}
 </style>
 </head>
 <body>
 <header class="hero" id="top">
   <div class="wrap">
+    <nav class="lang no-print" aria-label="Language"><a href="./" hreflang="ko" lang="ko" title="한국어" aria-current="page">KO</a><span>|</span><a href="en/" hreflang="en" lang="en" title="English">EN</a><span>|</span><a href="id/" hreflang="id" lang="id" title="Bahasa Indonesia">ID</a></nav>
     <div class="hero-top">
       <div class="hero-kicker">시장조사 보고서</div>
       <div>2026.12.06</div>
